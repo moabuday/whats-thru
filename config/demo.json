@@ -1,0 +1,12 @@
+{
+  "_note": "Local demo accounts only. Seeded when DEMO_MODE is on. Never used in production.",
+  "users": [
+    { "username": "admin", "password": "Admin-Demo-2026", "name": "مدير النظام", "role": "admin" },
+    { "username": "sweileh", "password": "Pharm-Demo-2026", "name": "صيدلية صويلح", "role": "pharmacist", "facility": "صويلح الشامل" },
+    { "username": "basheer", "password": "Pharm-Demo-2026", "name": "صيدلية البشير", "role": "pharmacist", "facility": "مستشفى البشير" }
+  ],
+  "patients": [
+    { "nationalId": "0000000001", "name": "أحمد (تجريبي)", "phone": "+962700000001" },
+    { "nationalId": "0000000002", "name": "سلمى (تجريبية)", "phone": "+962700000002" }
+  ]
+}

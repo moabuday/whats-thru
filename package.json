@@ -1,0 +1,12 @@
+{
+  "name": "whats-thru",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chronic-disease medicine pre-ordering web app (prototype, to be embedded in Sanad)",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server/app.js",
+    "test": "node --test test/flow.test.js",
+    "import:moh": "node scripts/import-moh.js"
+  }
+}

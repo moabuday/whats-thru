@@ -1,0 +1,4969 @@
+{
+ "source": "https://www.moh.gov.jo",
+ "fetchedAt": "2026-12-03T18:54:06.982Z",
+ "facilities": [
+  {
+   "type": "hospital",
+   "name": "مستشفى الطفيلة",
+   "location": "الطفيلة",
+   "address": "الطفيلة",
+   "contact": "المقسم : 798228844 الفاكس : 03/2250452"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى ابن النفيس",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:027102100 فاكس:027101103"
+  },
+  {
+   "type": "hospital",
+   "name": "مركز الامير حسين بن عبدالله الثاني",
+   "location": "عمان لواء الجامعة",
+   "address": "تلاع العلي وخلدا وام السماق",
+   "contact": "الهاتف:65825844 فاكس:65825844"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الجامعة الأردنية",
+   "location": "عمان لواء الجامعة",
+   "address": "الجامعة",
+   "contact": "الهاتف:065353444 فاكس:065353388"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى ابو عبيدة",
+   "location": "اربد لواء الاغوار الشمالية",
+   "address": "وادي الريان",
+   "contact": "الهاتف : 026570018 فاكس :26570148"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى ابن الهيثم",
+   "location": "عمان لواء الجامعة",
+   "address": "تلاع العلي وخلدا وام السماق",
+   "contact": "الهاتف:5516840 فاكس:5516842"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الأمير راشد بن الحسن",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:24100820 فاكس:27100797"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الملك المؤسس عبدالله الجامعي",
+   "location": "اربد لواء الرمثا",
+   "address": "الرمثا",
+   "contact": "الهاتف:27200600 فاكس:27095777"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الأمير فيصل",
+   "location": "الزرقاء لواء الرصيفة",
+   "address": "الرصيفة",
+   "contact": "الهاتف:053740343 فاكس:53740387"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى اربد الاسلامي",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:027273111 فاكس:27259222"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الأمير زيد بن الحسين",
+   "location": "الطفيلة لواء قصبة الطفيلة",
+   "address": "الطفيلة",
+   "contact": "الهاتف:32242992 فاكس:32242994"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الأميرة بديعة",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:027100262 فاكس:27101597"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى اربد التخصصي",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:0272710300 فاكس:027103605"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الأمير علي بن الحسين / الكرك",
+   "location": "الكرك لواء قصبة الكرك",
+   "address": "الكرك",
+   "contact": "الهاتف:32386400 فاكس:32386381"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الأميرة سلمى بنت عبدالله",
+   "location": "مأدبا لواء ذيبان",
+   "address": "ذيبان",
+   "contact": "المقسم : 05 / 3207101 الفاكس : 05 / 3207108"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاردن",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:65608080 فاكس:65607575"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاميرة ايمان /معدي",
+   "location": "البلقاء لواء دير علا",
+   "address": "معدي",
+   "contact": "المقسم :05/3584932 فاكس :05/3584935"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الأمير هاشم بن الحسين",
+   "location": "الزرقاء لواء قصبة الزرقاء",
+   "address": "الزرقاء",
+   "contact": "الهاتف:غير متوفر فاكس:32092043"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاستشاري",
+   "location": "عمان لواء قصبة عمان",
+   "address": "زهران",
+   "contact": "الهاتف:5001000 فاكس:5001010"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاميرة بسمة",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "المقسم : 27275555 الفاكس : 27278037"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الأميرة هيا بنت الحسين",
+   "location": "عجلون",
+   "address": "عجلون",
+   "contact": "الهاتف:غير متوفر فاكس:64400335"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاستقلال",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:65652600 فاكس:65652710"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاميرة راية",
+   "location": "اربد لواء الكورة",
+   "address": "دير أبي سعيد",
+   "contact": "الهاتف:026521626 فاكس:26521629"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الملكـــة علياء",
+   "location": "عمان لواء ماركا",
+   "address": "طارق",
+   "contact": "الهاتف:65154285 فاكس:65159821"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاسراء",
+   "location": "عمان لواء الجامعة",
+   "address": "صويلح",
+   "contact": "الهاتف:65300300 فاكس:65347888"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاميرة رحمة",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "المقسم : 02 / 6911248 الفاكس : 02 / 7102149"
+  },
+  {
+   "type": "hospital",
+   "name": "مدينة الحسين الطـبية",
+   "location": "عمان لواء الجامعة",
+   "address": "تلاع العلي وخلدا وام السماق",
+   "contact": "الهاتف:65331225 فاكس:غير متوفر"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاسلامي / العقبة",
+   "location": "العقبة لواء قصبة العقبة",
+   "address": "العقبة",
+   "contact": "الهاتف:032018444 فاكس:032018844"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الايمان / عجلون",
+   "location": "عجلون لواء قصبة عجلون",
+   "address": "عجلون",
+   "contact": "الهاتف:0798228866 فاكس:0264211921"
+  },
+  {
+   "type": "hospital",
+   "name": "مركز التأهيل الأردني",
+   "location": "عمان لواء الجامعة",
+   "address": "تلاع العلي وخلدا وام السماق",
+   "contact": "الهاتف:65813834 فاكس:5813834"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاسلامي / عمــان",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:45685103 فاكس:65661773"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى البشير",
+   "location": "عمان لواء قصبة عمان",
+   "address": "الاشرفية / شارع التاج",
+   "contact": "الهاتف:064702965 فاكس:4772189"
+  },
+  {
+   "type": "hospital",
+   "name": "مركز الرعاية النفسية",
+   "location": "عمان لواء ماركا",
+   "address": "ماركا",
+   "contact": "الهاتف:غير متوفر فاكس:64883709"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاقصى",
+   "location": "عمان لواء ماركا",
+   "address": "طارق",
+   "contact": "الهاتف:65065064 فاكس:65065064"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الحسين / السلط",
+   "location": "البلقاء لواء قصبة البلقاء",
+   "address": "السلط",
+   "contact": "الهاتف:053491800 فاكس الادارة: 053491803 فاكس الطوارئ: 053491809"
+  },
+  {
+   "type": "hospital",
+   "name": "مركز الملكة علياء لأمراض جراحة القلب",
+   "location": "عمان لواء الجامعة",
+   "address": "تلاع العلي وخلدا وام السماق",
+   "contact": "الهاتف:65331345 فاكس:65331345"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الامل",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:5607155 فاكس:5005061"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى اليرموك",
+   "location": "اربد لواء بني كنانة",
+   "address": "سما الروسان",
+   "contact": "الهاتف : 02/7585980 الفاكس 02/7585994"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الدكتور جميل التوتنجي",
+   "location": "عمان لواء سحاب",
+   "address": "سحاب",
+   "contact": "المقسم : 06 / 4020090 الفاكس : 06 / 4020079"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الامير هاشم بن عبدالله الثاني",
+   "location": "العقبة",
+   "address": "العقبة",
+   "contact": "الهاتف: 032092030 فاكس: 032092043"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الاهلي",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:65664164 فاكس:65603948"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الرمثا",
+   "location": "اربد لواء الرمثا",
+   "address": "الرمثا",
+   "contact": "الهاتف:027382458 فاكس:27382366"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الحسين",
+   "location": "عمان لواء الجامعة",
+   "address": "عمان",
+   "contact": "الهاتف:65331225 فاكس:غير متوفر"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الايطالي / الكرك",
+   "location": "الكرك لواء قصبة الكرك",
+   "address": "الكرك",
+   "contact": "الهاتف:032351145 فاكس:032351245"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الرويشد",
+   "location": "المفرق",
+   "address": "الرويشد",
+   "contact": "المقسم : 02 6292183 الفاكس : 02 / 6292182"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الملك طلال",
+   "location": "المفرق",
+   "address": "المفرق",
+   "contact": "الهاتف:غير متوفر فاكس:غير متوفر"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الايطالي / عمان",
+   "location": "عمان لواء قصبة عمان",
+   "address": "المدينة",
+   "contact": "الهاتف:64777101 فاكس:64750400"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الزرقاء",
+   "location": "الزرقاء لواء قصبة الزرقاء",
+   "address": "الزرقاء",
+   "contact": "المقسم : 05 /3758200 الفاكس / 05/ 3758235"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الملكة رانيا للأطفال",
+   "location": "عمان",
+   "address": "شارع الملك عبدالله الثاني",
+   "contact": "الهاتف:065804804"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى البوتاس",
+   "location": "الكرك",
+   "address": "غور المزرعة",
+   "contact": "الهاتف:03665116 فاكس:03377125"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الشونة الجنوبية",
+   "location": "البلقاء",
+   "address": "الشونة الجنوبية",
+   "contact": "المقسم : 053581051 الفاكس : 0503581323"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى البيادر",
+   "location": "عمان لواء وادي السير",
+   "address": "وادي السير",
+   "contact": "الهاتف:65853375 فاكس:65857323"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الكرامـة",
+   "location": "عمان لواء ناعور",
+   "address": "ناعور",
+   "contact": "الهاتف:064201561 فاكس:64200327"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى التخصصي",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:5668862 فاكس:5685564"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الكرك",
+   "location": "الكرك لواء قصبة الكرك",
+   "address": "الكرك",
+   "contact": "الهاتف:032360710 فاكس:32386195"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الجاردنز",
+   "location": "عمان قصبة عمان",
+   "address": "شارع الصعب بن جثامة",
+   "contact": "الهاتف:5777111 فاكس:5777110"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى المفرق",
+   "location": "المفرق لواء قصبة المفرق",
+   "address": "المفرق",
+   "contact": "الهاتف:026231176 فاكس:26231467"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الجزيرة",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:65657581 فاكس:5676356"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الملكة رانيا",
+   "location": "معان لواء البتراء",
+   "address": "الطيبة",
+   "contact": "الهاتف:032150901 فاكس:32150629"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الحرمين",
+   "location": "عمان قصبة عمان",
+   "address": "شارع الملكة رانيا",
+   "contact": "الهاتف:55200002 فاكس:5502577"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى النديم",
+   "location": "مأدبا لواء قصبة مادبا",
+   "address": "مادبا",
+   "contact": "الهاتف:053241700 فاكس:53241703"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الحكمة",
+   "location": "الزرقاء لواء قصبة الزرقاء",
+   "address": "الزرقاء",
+   "contact": "الهاتف:053990990 فاكس:053931100"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الحمايدة",
+   "location": "عمان لواء القويسمة",
+   "address": "ام قصير والمقابلين",
+   "contact": "الهاتف:64785555 فاكس:64788055"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى جرش",
+   "location": "جرش لواء قصبة جرش",
+   "address": "جرش",
+   "contact": "المقسم : 02 /6340271 الفاكس : 02 / 6340283"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الحنان",
+   "location": "عمان لواء قصبة عمان",
+   "address": "رأس العين",
+   "contact": "الهاتف:64750800 فاكس:64786814"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى غور الصافي",
+   "location": "الكرك لواء الاغوار الجنوبية",
+   "address": "غور الصافي",
+   "contact": "المقسم : 03 / 2300342 الفاكس : 03 /2302468"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الحياة",
+   "location": "عمان لواء قصبة عمان",
+   "address": "بدر",
+   "contact": "الهاتف:64393111 فاكس:64383111"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى م. الأمير حمزة",
+   "location": "عمان لواء ماركا",
+   "address": "بسمان",
+   "contact": "الهاتف:0797802904 فاكس:65053792"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الخالدي",
+   "location": "عمان لواء قصبة عمان",
+   "address": "زهران",
+   "contact": "الهاتف:64644281 فاكس:64616801"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى معاذ بن جبل",
+   "location": "اربد لواء الاغوار الشمالية",
+   "address": "الشونة الشمالية",
+   "contact": "الهاتف:026581044 فاكس:26587378"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الخنساء",
+   "location": "عمان قصبة عمان",
+   "address": "شارع فاطمة بنت اسد",
+   "contact": "الهاتف:4627628 فاكس:4656193"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى معان",
+   "location": "معان لواء معان",
+   "address": "معان",
+   "contact": "المقسم : 03 / 2132222 الفاكس : 03 / 2131118"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الرازي الجديد",
+   "location": "الزرقاء لواء الرصيفة",
+   "address": "الرصيفة",
+   "contact": "الهاتف:053744167 فاكس:053744169"
+  },
+  {
+   "type": "hospital",
+   "name": "المركز الوطني لتأهيل المدمنين",
+   "location": "عمان لواء الجامعة",
+   "address": "شفا بدران",
+   "contact": "الهاتف:65233045 فاكس:65233048"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الرشيد النفسي",
+   "location": "البلقاء لواء عين الباشا",
+   "address": "عين الباشا",
+   "contact": "الهاتف:4722248 فاكس:5240427"
+  },
+  {
+   "type": "hospital",
+   "name": "المركز الوطني للصحة النفسية",
+   "location": "البلقاء لواء ماحص و الفحيص",
+   "address": "الفحيص",
+   "contact": "الهاتف:064702976 فاكس:4720518"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الروم الكاثوليك",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:027272275 فاكس:027257900"
+  },
+  {
+   "type": "hospital",
+   "name": "النسائية و الأطفال / المفرق",
+   "location": "المفرق لواء قصبة المفرق",
+   "address": "المفرق",
+   "contact": "الهاتف:26236201 فاكس:26231517"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى السلام",
+   "location": "الكرك لواء قصبة الكرك",
+   "address": "الكرك",
+   "contact": "الهاتف:032305885 فاكس:032305777"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الامير حسين بن عبدالله الثاني",
+   "location": "البلقاء عين الباشا",
+   "address": "عين الباشا",
+   "contact": "المقسم :06 5351636 فاكس :5351652"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الشميساني",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:65607431 فاكس:65669310"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى البادية الشمالية",
+   "location": "المفرق البادية الشمالية",
+   "address": "البادية الشمالية",
+   "contact": "الهاتف:027298040 فاكس:02 / 6298043"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الشهيد ابو دية",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:65666177 فاكس:64612141"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الضليل",
+   "location": "الزرقاء",
+   "address": "الضليل",
+   "contact": "الهاتف:053824144 فاكس:053824145"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى العقبة الحديث",
+   "location": "العقبة لواء قصبة العقبة",
+   "address": "العقبة",
+   "contact": "الهاتف:032016677 فاكس:032013609"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى العيون التخصصي",
+   "location": "عمان لواء الجامعة",
+   "address": "تلاع العلي وخلدا وام السماق",
+   "contact": "الهاتف:65511176 فاكس:5521107"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى القدس",
+   "location": "عمان لواء قصبة عمان",
+   "address": "رأس العين",
+   "contact": "الهاتف:64387181 فاكس:64386212"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى القواسمي التخصصي",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:027243401 فاكس:027240885"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى المحبة",
+   "location": "مأدبا لواء قصبة مادبا",
+   "address": "مأدبا",
+   "contact": "الهاتف:53245541 فاكس:53245362"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى المركز العربي الطبي",
+   "location": "عمان لواء قصبة عمان",
+   "address": "زهران",
+   "contact": "الهاتف:65921199 فاكس:65921282"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى المقاصد الخيرية",
+   "location": "عمان قصبة عمان",
+   "address": "شارع سيف الدولة الحمداني",
+   "contact": "الهاتف:4377000 فاكس:4398003"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى المواساة",
+   "location": "عمان لواء ماركا",
+   "address": "ماركا",
+   "contact": "الهاتف:64896842 فاكس:64896806"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى النجاح",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:027100170 فاكس:027100171"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى النخبة / ميلاد",
+   "location": "عمان لواء ماركا",
+   "address": "ماركا",
+   "contact": "الهاتف:64886003 فاكس:64886003"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى الهلال الاحمر",
+   "location": "عمان لواء قصبة عمان",
+   "address": "اليرموك",
+   "contact": "الهاتف:64779131 فاكس:64779136"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى تلاع العلي",
+   "location": "عمان لواء الجامعة",
+   "address": "تلاع العلي وخلدا وام السماق",
+   "contact": "الهاتف:5339008 فاكس:65330314"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى جبل الزيتون",
+   "location": "الزرقاء لواء قصبة الزرقاء",
+   "address": "الزرقاء",
+   "contact": "الهاتف:053655555 فاكس:053655550"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى جبل عمان",
+   "location": "عمان لواء قصبة عمان",
+   "address": "زهران",
+   "contact": "الهاتف:4642362 فاكس:4642466"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى دار السلام",
+   "location": "عمان لواء وادي السير",
+   "address": "وادي السير",
+   "contact": "الهاتف:5850008 فاكس:5810019"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى راهبات الوردية",
+   "location": "اربد لواء قصبة اربد",
+   "address": "اربد",
+   "contact": "الهاتف:027272011 فاكس:027104415"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى رويال",
+   "location": "عمان قصبة عمان",
+   "address": "شارع الاردن",
+   "contact": "الهاتف:5009000 فاكس:5009022"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى سارا",
+   "location": "المفرق لواء قصبة المفرق",
+   "address": "المفرق",
+   "contact": "الهاتف:026230301 فاكس:026232300"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى عاقله",
+   "location": "عمان لواء قصبة عمان",
+   "address": "زهران",
+   "contact": "الهاتف:64642441 فاكس:64642447"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى عبد الهادي",
+   "location": "عمان لواء قصبة عمان",
+   "address": "زهران",
+   "contact": "الهاتف:64627628 فاكس:64659534"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى عمان الجراحي",
+   "location": "عمان لواء قصبة عمان",
+   "address": "زهران",
+   "contact": "الهاتف:64641261 فاكس:64643350"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى فرح",
+   "location": "عمان لواء قصبة عمان",
+   "address": "زهران",
+   "contact": "الهاتف:4603555 فاكس:4614440"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى فلسطين",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:65607071 فاكس:65686406"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى فيلادلفيا",
+   "location": "عمان لواء وادي السير",
+   "address": "وادي السير",
+   "contact": "الهاتف:65854802 فاكس:65854818"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى قصر شبيب",
+   "location": "الزرقاء لواء قصبة الزرقاء",
+   "address": "الزرقاء",
+   "contact": "الهاتف:053992325 فاكس:053983005"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى لوزميلا",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:64624345 فاكس:64619347"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى م. الصفاء التخصصي",
+   "location": "جرش لواء قصبة جرش",
+   "address": "جرش",
+   "contact": "الهاتف:26351055 فاكس:26342055"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى ماركا التخصصي الاسلامي / الرحمة",
+   "location": "عمان لواء ماركا",
+   "address": "ماركا",
+   "contact": "الهاتف:488881 فاكس:64875173"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى مركز الحسين للسرطان",
+   "location": "عمان لواء الجامعة",
+   "address": "الجبيهة",
+   "contact": "الهاتف:65353000 فاكس:65342567"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى مصح النور",
+   "location": "المفرق لواء قصبة المفرق",
+   "address": "المفرق",
+   "contact": "الهاتف:026231014 فاكس:026230189"
+  },
+  {
+   "type": "hospital",
+   "name": "مستشفى هبة للتوليد",
+   "location": "عمان لواء قصبة عمان",
+   "address": "العبدلي",
+   "contact": "الهاتف:65004488 فاكس:65687454"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي حي الرشيد",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "05/3743110"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي السلط",
+   "location": "البلقاء",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي وادي الحور",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "02/3516048"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الريشة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "02 / 2062583"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الزرقاء الشامل الجديد",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الحصن",
+   "location": "اربد",
+   "address": "",
+   "contact": "02 / 7010523"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي البتراء",
+   "location": "معان",
+   "address": "",
+   "contact": "03 /2156025"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ارحاب",
+   "location": "المفرق",
+   "address": "",
+   "contact": "03 / 6206020"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الجبيهة الشامل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /5159411/5"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي احد",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4024194"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ام قصير/ المقابلين",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 4200560"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي القويسمة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4746525"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي خريبة السوق",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4126125"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ابو علندا",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4161586"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الموقر",
+   "location": "شامل",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي نتل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الجيزة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي سحاب",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ماركا الشامل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 / 4891381"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي صويلح الشامل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /5341253"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي عمان الشامل ( الشميساني )",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5677351"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي بدر",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5471297"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الجوفة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي طبربور",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 / 5056905"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي البصة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5481196"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الاميرة بسمة (رأس العين) / شامل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الهاشمي الشمالي",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 / 4918901/2"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ام البساتين",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4291505/4"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ناعور",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /5727409"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي النصر",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4902737"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي مرج الحمام",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 / 5712725"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي وادي السير",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5814399"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي حي نزال",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي اللويبدة الشرقي / شامل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4649830"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي اسكان أبو نصير الشامل التدريبي",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5230554"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي حبراص",
+   "location": "اربد",
+   "address": "",
+   "contact": "02 / 7525624"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي كفر عوان",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي دير أبي سعيد",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الرمثا الشامل",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي سهل حوران الشامل",
+   "location": "اربد",
+   "address": "",
+   "contact": "02 / 7350279"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي المشارع /",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي جامعة اليرموك",
+   "location": "اربد",
+   "address": "",
+   "contact": "02 / 7211111"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي حوارة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي النعيمة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي قميم",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الطيبة/ اربـــد",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي كفريوبا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي المزار",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الفاروق",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الصريح",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي المغير",
+   "location": "اربد",
+   "address": "",
+   "contact": "02 / 7570063"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي حكما",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ملكا",
+   "location": "اربد",
+   "address": "",
+   "contact": "02 / 7505311"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الكرامة",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الطوال الجنوبي",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي زي",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الصبيحي",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي يرقا",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي عيرا",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "3520411"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الفحيص",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي عين الباشا",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي البقيع/ البلقـــاء",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ماحص",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "حي الامير حمزة الشامل",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي المشيرفة الشامل",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي اسكان الهاشمية",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "05 / 3813711"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي بيرين",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الازرق الشامل",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الضليل",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي وادي الحجر",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الاميرة بسمة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "03 / 2014105"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي القويرة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي العقبة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "03 / 2018920"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي المريغة",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الحسينية",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ايل",
+   "location": "معان",
+   "address": "",
+   "contact": "03 / 2130027"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الجفر",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الشوبك",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي معان",
+   "location": "معان",
+   "address": "",
+   "contact": "03 / 2131706"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي عين البيضاء",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "0772425039 - 03 / 2264214"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي بصيرا",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الحسا",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي القادسية/ الطفيلة",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي العيص",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "03 / 2250490"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي فقوع",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي مؤتة",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ذات رأس",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي مؤاب",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي طلال (مغير)",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي عي",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي القطرانة",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي المزار الجنوبي",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي البشرية",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ام الجمال",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي دير الكهف",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الاشرفية/ المفــرق",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الرويشد",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الرفاعيات",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الصفاوي",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي صبحا",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الزعتري الشامل",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي المفرق",
+   "location": "المفرق",
+   "address": "",
+   "contact": "04 / 6234319"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي نادرة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي منشية بني حسن",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الخالدية/ المفرق",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الحمراء",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الباعج",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي بلعما",
+   "location": "المفرق",
+   "address": "",
+   "contact": "04 / 6202008"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي المنصورة/ المفرق",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي مغير السرحان",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي سما السرحان",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الطفيلة",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "03 / 2241761"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي غور المزرعة/ الأغوار الجنوبية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الكرك",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الربة",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ام القطين",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي البادية الشمالي",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي شمال مادبا",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06 / 3290285"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي برما",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الرازي/ جرش",
+   "location": "جرش",
+   "address": "",
+   "contact": "02 /6339062"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ساكب",
+   "location": "جرش",
+   "address": "",
+   "contact": "02 / 6337001"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي جرش",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي اشتفينا الشامل",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي عرجان",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي صخرة",
+   "location": "عجلون",
+   "address": "",
+   "contact": "02/6445019"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي عنجرة",
+   "location": "عجلون",
+   "address": "",
+   "contact": "02 / 6461059"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الامير الحسن (كفرنجة)",
+   "location": "عجلون",
+   "address": "",
+   "contact": "02 / 6454047"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي عجلون",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي لب",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الفيصلية/ مادبا",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي العريض",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي حنينا/ مادبا",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ماعين",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي مليح",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي ذيبان",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "comprehensive",
+   "name": "مركز صحي الحي الشرقي",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي دلاغة",
+   "location": "معان",
+   "address": "",
+   "contact": "03/2128020"
+  },
+  {
+   "type": "primary",
+   "name": "مركزصحي الراجف",
+   "location": "معان",
+   "address": "",
+   "contact": "03 /2128089"
+  },
+  {
+   "type": "primary",
+   "name": "مركزصحي الطيبة الجنوبية",
+   "location": "معان",
+   "address": "",
+   "contact": "03/ 2150059"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اصلاح وتأهيل سواقه",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4716011"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اصلاح وتأهيل / ماركا العسكري",
+   "location": "العاصمة",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابو صياح",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4888548"
+  },
+  {
+   "type": "primary",
+   "name": "مركز الاستقلال الاولي",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4610927"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الغويبة",
+   "location": "الكرك",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام رمانة",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام النعام",
+   "location": "المفرق",
+   "address": "",
+   "contact": "04/ 6210763"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرمثا",
+   "location": "اربد",
+   "address": "",
+   "contact": "02 / 7383089"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابو السوس",
+   "location": "العاصمة",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الغوير",
+   "location": "الكرك",
+   "address": "",
+   "contact": "03 / 2386703"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الأمير هاشم",
+   "location": "عجلون",
+   "address": "",
+   "contact": "02 /6450319"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العرين",
+   "location": "العاصمة",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اصلاح و تأهيل الجويدة / ذكور",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 / 4125040"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اصلاح و تأهيل الجويدة / اناث",
+   "location": "العاصمة",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحسينية الشرقي",
+   "location": "معان",
+   "address": "",
+   "contact": "03 / 2172156"
+  },
+  {
+   "type": "primary",
+   "name": "مركز اصلاح و تأهيل الطفيلة",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابن النفيس",
+   "location": "المفرق",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي منشية الغياث",
+   "location": "المفرق",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "م . صحي القسطل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابو علندا/سكن كريم",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4120053"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اصلاح وتأهيل الموقر",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4300420"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مطار الملكة علياء",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4452234"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اليادودة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 / 4129678"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الياهون",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المستندة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4160601"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الطيبة/ شرق عمان",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4128623"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرميل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4714073"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الجويدة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4120253"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام نوارة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4771611"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ارينبة الغربية",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4460655"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام الرصاص",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4714012"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الزميلة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4719048"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الذهيبة الشرقية",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4050443"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الذهيبة الغربية",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4051294"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي خشافية الدبايبة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4024207"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي رجم الشامي",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4024317"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابو حليليفة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4714029"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام العمد/ شرق عمان",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4290174"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ضبعة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الجميل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4400117"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرامة/ شرق عمان",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4400213"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي النقيرة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4050446"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الفيصلية/ شرق عمان",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4025115"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اللبن",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي نزهة سحاب",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4162647"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اصلاح و تأهيل ماركا",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4875866"
+  },
+  {
+   "type": "primary",
+   "name": "مجلس الامة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5664121"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي النظيف",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4769621"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام الحسين",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5546194"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي قصر العدل",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5621315"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مطار ماركا المدني",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 / 4891404"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي زبود",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /5728159"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي أم القطين",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5725554"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي صالحية العابد",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4904667"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حسبان",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 4251425"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المرقب",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4913643"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الزهور",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4399165"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الهاشمية",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4619395"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العدسية/ العاصمة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5868170"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي القصور (الهاشمي الجنوبي)",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 4907921"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ضاحية الحسين/ العاصمة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5530181"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي شفا بدران",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/ 5231597"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي النظيف(المريخ)",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4773177/6"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي النزهة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /5687656/7"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جبل عمان / اولي",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العال",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4250353"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الربوة_هملان",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4906580"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الروضة/ العاصمة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4250339/8"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العودة (أم تينة) / اولي",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي التاج / اولي",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المنارة/ العاصمة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4743235"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي التطوير الحضري ماركا",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4896190"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي أبو أيوب الانصاري (الهلال) / اولي",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي خرجا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سمر",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حرثا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 -06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سحم",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحمه الأردنية",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي أم قيس",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اليرموك",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كفر سوم",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي يبلا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي أبدر",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حريما",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرفيد",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي زمال",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جفين",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080- 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي تبنة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جنين الصفا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جديتا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سموع",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كفر ابيل",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي بيت أيدس",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كفر راكب",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الأشرفية/ الكـــورة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كفر الماء",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الشجرة الحنوبي / اولي",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الطرة الجنوبي",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الذنيبة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الطرة الشمالي",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عمراوة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي البويضة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الشجرة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرمثا الشمالي",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرمثا الغربي",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي معبر وادي الاردن",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كريمة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابو سيدو",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي وادي الريان",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المنشية / الاغوار الشمالية",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الشونة الشمالية",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي وقاص",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الشيخ حسين",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اصلاح و تأهيل اربد / اربد",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي التطوير الحضري",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الطوال",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرازي/ اربـــد",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ججين",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جحفيه",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حوفا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي زحر",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مخربا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حور",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي زوبيا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي فوعرا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سوم /",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الخراج",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كفر اسد",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي صما",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي دير السعنة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي بيت يافا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عنبة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ديريوسف",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ارحابا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي صمد والزعترة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حبكا /",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ايدون",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كتم",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كفرجايز",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي بشرى",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سال",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي بيت راس",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي علعال",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الزهراوي",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حنينا/ اربـــد",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي التركمان",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي البارحة",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابن سينا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ضاحية الحسين/ اربـــد",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سما الروسان الأولي",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عقربا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حاتم",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المشرفة/ الشونة الجنوبية",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرامة/ الشونة الجنوبية",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي النهضة (الحجار الطوال)",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي (سويمة) الامير نايف بن عاصم",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الروضة/ الشونة الجنوبية",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الجوفه",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الشونة الجنوبية",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مثلث العارضة",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ظهرة الرملة",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي تل المنطح",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرويحة",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي خزما",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي البلاونه",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ضرار ابن الأزور",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الطوال الشمالي",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي دير علا",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي معدي",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الاصلاح والتأهيل الرميمين",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي البقعان",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الاصلاح و التأهيل/ البلقـــاء",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي السرو",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الخندق و الاسكان",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اسكان المغاريب وأم زيتون",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الرمان",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي موبص",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سيحان",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي السليحي",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي بيوضة الشرقية",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي علان",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي صافوط",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ارميمين",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سلحوب",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اليزيدية",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام جوزة",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابو نصير",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المنشية/ البلقـــاء",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي وادي الاكراد",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي خادم الحرمين",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جريبا",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حي الجندي",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جبل طارق",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي البتراوي_حي معصوم",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حي الفلاح",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عوجان",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحلابات الشرقي",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابو الزيغان/ الزرقاء",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام الصليح",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العالوك",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي صروت",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الكمشة",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العمري",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي (اصلاح وتأهيل الزرقاء الجديد )",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الهاشمية / الزرقاء",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي السخنة",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي النقب / التطوير الحضري",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي التطوير الحضري / ياجوز",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اسكان الامير طلال",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الزواهرة",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي شبيب",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اوهيدة",
+   "location": "معان",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي دوقرا",
+   "location": "اربد",
+   "address": "",
+   "contact": "02 /7324027"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الشامية",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الكرامة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي البلدة القديمة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي رم",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي القريقرة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الخزان",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي بئر مذكور",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الديسة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي رحمه",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الاستقلال",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الشراه",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المدورة الجديد",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي معان الغربي",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سمو الاميرة رحمة بنت الحسن",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المدورة",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المقارعية",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اذرح",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المحمدية",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الهاشمية / معان",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الفرذخ",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي روضة الأمير راشد(القاع)",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العبدلية/ معان",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مثلث الشوبك",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المنشية / معان",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جابر الأنصاري-صلما",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي واد زيد",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المنصورة",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ارويم",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ارحاب",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ابو بنا",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الجرف",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "الجرف"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي غرندل",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي صنفحة",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عيمة",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي بتير",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الشهابية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي منشية أبو حمور",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الجديدة",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العدنانية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العراق",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي راكين",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كثربا",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الثنية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الجدعا",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي السماكية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي القصر",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الطيبة الجنوبية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي أدر",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مجرا",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي امرع",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الدفيانة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المكيفته",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي روضة الاميرة بسمة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الكوم الاحمر",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عمرة وعميرة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اصلاح وتأهيل ام اللولو",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المزرعة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حدود جابر",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الزبيدية",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي السويلمة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي النهضه",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جابر السرحان",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المبروكة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ايدون بني حسن",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عين بني حسن",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حوشا",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي خالد بن الوليد _الزنية",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الدجنية",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ام السرب",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي ثغرة الجب",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حيان الرويبض",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحرش",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الزعتري",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي فاع",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حي الحسين",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحي الجنوبي",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المفرق",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي القادسية/ جرش",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحدادة",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الكفير",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الاصلاح والتاهيل/قفقفا",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المنصورة (خشيبة)",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المشيرفة/ جرش",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مرصع /",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كفر خل",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الطفيلة",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المعمورة/ الأغوار الجنوبية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي (غور الصافي) سمو الاميرة صالحة بنت عاصم/ الأغور الجنوبية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي فيفا/ الأغوار الجنوبية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي غور الحديثة/ الأغوار الجنوبية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحوية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مرود",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سول",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي دمنة",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي وادي الكرك",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي صرفا",
+   "location": "الكرك",
+   "address": "",
+   "contact": "هاتف:2312713"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المرج",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مدين",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحسينية/ الكرك",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي محي",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سد السلطاني",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جوزا",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الياروت",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي خشاع السليتين",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حدود الرويشد (الكرامة)",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي كوم الرف",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الازايدة",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي دليلة الحمايدة",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الهلالية",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جبة",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المصطبة",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي بليلا",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي قفقفا",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي سوف",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عين البستان",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الاستقلال",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الحرث",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي صنعار",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عبين",
+   "location": "عجلون",
+   "address": "",
+   "contact": "02 / 6441069"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي راس منيف (عفنا)",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الصفا الجديد ( الجبل الاخضر)",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي اوصرة",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي حلاوة",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي باعون",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي راسون",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي راجب",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الوهادنة",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي عين جنا",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الهاشمية / عجلون /",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي الفيحاء",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العالية",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي العريش",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مادبا الجنوبي",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي جرينة",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي المخيم",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "primary",
+   "name": "مركز صحي مادبا الغربي",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام صيحون",
+   "location": "معان",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الصالحية",
+   "location": "العقبة",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الراشدية",
+   "location": "العقبة",
+   "address": "",
+   "contact": "03/ 2042098"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي القنية",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "05 / 3811862"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي المشيرفة/ شرق عمان",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام الوليد",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4420109"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي منجا",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4480036"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام بطمة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/4050351"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الكتيفة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي البنيات / العاصمة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /4205278"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي كوم ياجوز",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام الاسود",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 /5471099"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي عراق الامير",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06 / 5481199"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام عبهرة",
+   "location": "العاصمة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ابو هابيل",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي تقبل و أم الجدايل",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي شطنا",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي كفرعان",
+   "location": "اربد",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي بيضا",
+   "location": "معان",
+   "address": "",
+   "contact": ""
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الجواسرة",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي جسر الملك حسين",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الشونة الجديدة (السكنة)",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام عياش",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ميسرة و فتوش",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي داميا",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ابو الزيغان/ ديــر عـلا",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي مجدلا",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام الدنانير",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي السحلولية",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام انجاصة",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي خريسان",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الشخوت",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الدهيثم",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي حي نصار",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الحلابات الغربي",
+   "location": "الزرقاء",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي فينان / فرعي",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي السجن",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي منيشير",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الغال",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي دبة حانوت",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الحميمة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الطويسة",
+   "location": "العقبة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الثغرة",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي (مضيبيع) الفيصلية",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الاصلاح والتاهيل معان",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي رأس النقب",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي قرين",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي بئر ابو دنة",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الصدقة",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي بسطه",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الجهير",
+   "location": "معان",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي عابل",
+   "location": "الطفيلة",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي زملةالامير غازي",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي المنارة/ بادية شمال",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي دير ورق",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي حميد والكرم",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي حيان مشرف",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي المفردات",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي المشرفة/ المفرق",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الدقمسة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ام بطيمة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي بريقا",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الاكيدر",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الخناصري",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي دحل",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي المدور",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي المنيفة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي رباع السرحان",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي حمامة العموش",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي روضة الأمير محمد(الخربة السمرا)",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي عصفور والثغرة",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي مقبلة",
+   "location": "جرش",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي النقع/ الأغوار الجنوبية",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الرشايدة",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي سجن الكرك / اولي",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي زحوم",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الوادي الأبيض",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي بذان",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي شيحان",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي حمود",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الزهراء",
+   "location": "الكرك",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي مثناة راجل",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي مدور القن",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي العاقب",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الجبية",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/ 515941506"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي صبحية",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي روضة الامير علي بن الحسين(أبو الفرث)",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي روضة الأمير حمزة",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي بني هاشم (حمراء السحيم)",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي تل الرماح",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي سبع اصير",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ديرالقن",
+   "location": "المفرق",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركزحوية البلاونة",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي برزا",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي فلحا",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي القريات",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي حي نمر",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي صفصافة",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي ثغرة زبيد",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي اشتفينا",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي المرجم",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي سامتا",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الساخنة",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي محنا",
+   "location": "عجلون",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "sub",
+   "name": "مركز صحي الشقيق",
+   "location": "مأدبا",
+   "address": "",
+   "contact": "06/5008080 - 06/5004545"
+  },
+  {
+   "type": "mch",
+   "name": "مركز امومة وطفولة الريادي لخدمات الرعاية الصحية",
+   "location": "البلقاء",
+   "address": "",
+   "contact": "هاتف:لا يوجد"
+  }
+ ]
+}
