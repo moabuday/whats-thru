@@ -10,10 +10,11 @@ const TEMPLATES = {
 };
 
 function whatsappFromEnv(env = process.env) {
-  if (!env.WHATSAPP_TOKEN || !env.WHATSAPP_PHONE_NUMBER_ID) return null;
+  if (!env.WHATSAPP_TOKEN) return null;
   return {
     token: env.WHATSAPP_TOKEN,
-    phoneNumberId: env.WHATSAPP_PHONE_NUMBER_ID,
+    // The admin's sender setting takes precedence over this.
+    phoneNumberId: env.WHATSAPP_PHONE_NUMBER_ID || '',
     apiVersion: env.WHATSAPP_API_VERSION || 'v27.0',
     language: env.WHATSAPP_LANGUAGE || 'ar',
     testRecipient: env.WHATSAPP_TEST_RECIPIENT || '',
@@ -28,22 +29,32 @@ function internationalNumber(phone) {
   return /^[1-9]\d{7,14}$/.test(digits) ? digits : null;
 }
 
-function createWhatsApp(config, q, audit) {
-  const send = config?.fetch || fetch;
+// sender() returns the admin's { enabled, phoneNumberId }. The access token never leaves the server environment.
+function createWhatsApp(base, q, audit, sender) {
+  const send = base?.fetch || fetch;
   let chain = Promise.resolve();
 
-  // Sample patients have made-up numbers, so they are only ever redirected to the test recipient.
-  const recipient = (patient) => internationalNumber(patient.is_demo ? config.testRecipient : patient.phone);
+  // The configuration in force right now, or null when messages cannot be sent.
+  function active() {
+    if (!base) return null;
+    const admin = sender();
+    const phoneNumberId = admin.phoneNumberId || base.phoneNumberId;
+    return admin.enabled && phoneNumberId ? { ...base, phoneNumberId } : null;
+  }
+
+  // The number the patient entered wins over the one on file. Sample patients' numbers on file are made up,
+  // and a configured test recipient captures all of their messages.
+  const recipient = (p) => internationalNumber(p.is_demo ? base.testRecipient || p.whatsapp : p.whatsapp || p.phone);
 
   // What a new notification row should be marked as.
   function initialDelivery(kind, patientId) {
-    if (!config || !Object.hasOwn(TEMPLATES, kind)) return 'not_connected';
-    const p = q.get('SELECT phone,is_demo,consent_at FROM patients WHERE id=?', patientId);
-    if (p.is_demo && !config.testRecipient) return 'not_connected';
+    if (!active() || !Object.hasOwn(TEMPLATES, kind)) return 'not_connected';
+    const p = q.get('SELECT phone,whatsapp,is_demo,consent_at FROM patients WHERE id=?', patientId);
+    if (p.is_demo && !base.testRecipient && !p.whatsapp) return 'not_connected';
     return p.consent_at && recipient(p) ? 'queued' : 'failed';
   }
 
-  async function deliver(m) {
+  async function deliver(m, config) {
     let delivery = 'failed';
     let reason = '';
     try {
@@ -82,17 +93,18 @@ function createWhatsApp(config, q, audit) {
 
   // Call only after the transaction that queued the messages has committed.
   function flush() {
+    const config = active();
     if (!config) return chain;
-    const rows = q.all(`SELECT n.id, n.kind, r.code, r.pickup_at, f.name facility_name, p.name patient_name, p.phone, p.is_demo
+    const rows = q.all(`SELECT n.id, n.kind, r.code, r.pickup_at, f.name facility_name, p.name patient_name, p.phone, p.whatsapp, p.is_demo
       FROM notifications n JOIN requests r ON r.id=n.request_id JOIN facilities f ON f.id=r.facility_id JOIN patients p ON p.id=n.patient_id
       WHERE n.channel='whatsapp' AND n.delivery='queued'`);
     if (!rows.length) return chain;
     rows.forEach((m) => q.run("UPDATE notifications SET delivery='sending' WHERE id=?", m.id));
-    chain = chain.then(() => Promise.all(rows.map(deliver)));
+    chain = chain.then(() => Promise.all(rows.map((m) => deliver(m, config))));
     return chain;
   }
 
-  return { connected: !!config, initialDelivery, flush };
+  return { status: () => ({ tokenOnServer: !!base, connected: !!active() }), initialDelivery, flush };
 }
 
 module.exports = { createWhatsApp, whatsappFromEnv, internationalNumber };

@@ -56,8 +56,10 @@ Uses Meta's [WhatsApp Cloud API](https://developers.facebook.com/documentation/b
 | `wt_medicines_ready` | مرحباً {{1}}، علاجك للطلب رقم {{2}} جاهز للاستلام من {{3}} بتاريخ {{4}}. التفاصيل في التطبيق. |
 | `wt_medicines_received` | مرحباً {{1}}، تم استلام علاجك للطلب رقم {{2}} من {{3}}. نتمنى لك دوام الصحة والعافية. |
 
-3. Copy `.env.example` to `.env`, fill in the permanent access token and phone number ID, and run `npm start`. The start-up line should say `WhatsApp connected`. Never commit `.env`.
-4. In demo mode, sample patients have made-up numbers: their messages go only to `WHATSAPP_TEST_RECIPIENT` (your own phone), and are not sent if it is empty.
+3. Copy `.env.example` to `.env`, fill in the permanent access token, and run `npm start`. Never commit `.env`.
+4. In the admin view, under "واتساب والدفع والإعدادات", enter the single sender number all patients receive messages from, and its Phone Number ID. The ID is what selects the sender; the number is what patients are shown. (`WHATSAPP_PHONE_NUMBER_ID` in `.env` is used when the admin field is empty.) The admin card says whether sending is connected.
+5. Each patient enters their own WhatsApp number before sending a request. `079…` and `79…` are read as Jordanian (+962); other countries need `+` or `00`.
+6. In demo mode, sample patients' messages go to the number entered on screen. If `WHATSAPP_TEST_RECIPIENT` is set, all of them go there instead.
 
 The pharmacy's request screen shows each message's state. "Accepted by WhatsApp" does not prove it reached the phone; that needs Meta's delivery webhooks, which are not built yet, and neither is automatic retry. Failures appear in the admin audit log. Patients agree to WhatsApp updates on the consent screen.
 

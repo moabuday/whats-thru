@@ -33,7 +33,7 @@
   const full = (r) => {
     const f = db.facilities.find((x) => x.id === r.facility_id);
     const p = db.patients.find((x) => x.id === r.patient_id);
-    return { ...r, facility_name: f.name, governorate: f.governorate, facility_whatsapp: f.whatsapp, window_label: f.window_label, patient_name: p.name, national_id: p.national_id, patient_phone: p.phone };
+    return { ...r, facility_name: f.name, governorate: f.governorate, facility_whatsapp: f.whatsapp, window_label: f.window_label, patient_name: p.name, national_id: p.national_id, patient_phone: p.whatsapp || p.phone };
   };
   const docView = (d) => ({ id: d.id, kind: d.kind, filename: d.filename, mime: d.mime, size: d.size, expiresOn: d.expires_on, createdAt: d.created_at, expired: !!d.expires_on && d.expires_on < day() });
   const detail = (r) => ({
@@ -136,7 +136,7 @@
     const need = (...roles) => { if (!role) fail(401, 'يرجى تسجيل الدخول'); if (!roles.includes(role)) fail(403, 'لا تملك صلاحية'); };
 
     if (is('GET', 'config')) {
-      return { demo: true, staticDemo: true, governorates: db.governorates, maxAdvanceDays: db.settings.service.maxAdvanceDays,
+      return { demo: true, staticDemo: true, governorates: db.governorates, maxAdvanceDays: db.settings.service.maxAdvanceDays, whatsappSender: db.settings.whatsapp?.senderNumber || '',
         demoPatients: db.patients.filter((p) => !p.national_id.startsWith('DEMO')).map((p) => ({ nationalId: p.national_id, name: p.name })),
         demoStaff: db.users.filter((u) => u.active).map((u) => ({ username: u.username, name: u.name, role: u.role })) };
     }
@@ -145,11 +145,17 @@
     if (is('POST', 'auth/logout')) return {};
     if (is('GET', 'me')) {
       need('patient', 'pharmacist', 'admin');
-      return patient ? { role, name: patient.name, nationalId: patient.national_id, consented: !!patient.consent_at, unread: db.notifications.filter((n) => n.patient_id === patient.id && !n.read_at).length }
+      return patient ? { role, name: patient.name, nationalId: patient.national_id, phone: patient.phone, whatsapp: patient.whatsapp || '', consented: !!patient.consent_at, unread: db.notifications.filter((n) => n.patient_id === patient.id && !n.read_at).length }
         : { role, name: user.name, username: user.username, facility: user.facility_id ? facility(user.facility_id) : null };
     }
     if (is('GET', 'facilities')) return db.facilities.filter((f) => !f.deleted).sort((a, b) => b.enabled - a.enabled || a.name.localeCompare(b.name, 'ar'));
     if (is('GET', 'payment-methods')) return Object.entries(db.settings.payments).filter(([, v]) => v.enabled).map(([m, v]) => ({ method: m, mode: v.mode || null }));
+
+    if (is('POST', 'me/whatsapp')) {
+      need('patient');
+      patient.whatsapp = normalizeMobile(body.number) || fail(400, 'رقم الواتساب غير صحيح. مثال: 0791234567');
+      return { whatsapp: patient.whatsapp };
+    }
 
     if (path === 'me/consent' || /^(documents|requests|notifications)/.test(path) || path.endsWith('/interest')) {
       if (is('GET', 'documents/:id/file')) {
@@ -178,6 +184,7 @@
       if (is('POST', 'notifications/read')) { db.notifications.forEach((n) => { if (n.patient_id === patient.id) n.read_at ||= now(); }); return {}; }
       if (is('GET', 'requests')) return db.requests.filter((r) => r.patient_id === patient.id).reverse().map(detail);
       if (is('POST', 'requests')) {
+        if (!patient.whatsapp) fail(400, 'أدخل رقم الواتساب قبل إرسال الطلب');
         const f = facility(body.facilityId);
         if (!f.enabled) fail(409, 'الخدمة غير مفعّلة');
         if (f.busy) fail(409, f.busy_note || 'الصيدلية مشغولة حالياً');
@@ -249,8 +256,14 @@
     need('admin');
     if (is('GET', 'admin/dashboard')) return dashboard(query);
     if (is('GET', 'admin/audit')) return db.audit;
-    if (is('GET', 'admin/settings')) return db.settings;
+    const senderDefaults = { enabled: true, senderNumber: '', phoneNumberId: '' };
+    if (is('GET', 'admin/settings')) return { ...db.settings, whatsapp: { ...senderDefaults, ...db.settings.whatsapp, tokenOnServer: false, connected: false } };
     if (is('PUT', 'admin/settings')) {
+      if (body.whatsapp) {
+        const typed = String(body.whatsapp.senderNumber || '').trim();
+        const senderNumber = typed ? normalizeMobile(typed, { landline: true }) || fail(400, 'رقم المرسل غير صحيح') : '';
+        db.settings.whatsapp = { enabled: !!body.whatsapp.enabled, senderNumber, phoneNumberId: String(body.whatsapp.phoneNumberId || '').trim() };
+      }
       for (const [m, v] of Object.entries(body.payments || {})) if (db.settings.payments[m]) Object.assign(db.settings.payments[m], v, { mode: db.settings.payments[m].mode });
       Object.assign(db.settings.service, body.service || {});
       audit(user.username, 'settings_update');

@@ -5,6 +5,7 @@ const path = require('path');
 const crypto = require('crypto');
 const { openDatabase, hashPassword, ammanDate, ammanHour, addDays, weekday, GOVERNORATES } = require('./db');
 const { createWhatsApp, whatsappFromEnv } = require('./whatsapp');
+const { normalizeMobile } = require('../public/js/phone');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const DOC_KINDS = ['prescription', 'insurance', 'white_card', 'report'];
@@ -46,7 +47,7 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true, 
   const audit = (actor, action, detail = '') => q.run('INSERT INTO audit(actor,action,detail,at) VALUES(?,?,?,?)', actor, action, detail, now());
   const facility = (id) => q.get('SELECT * FROM facilities WHERE id=? AND deleted=0', id) || fail(404, 'المنشأة غير موجودة');
 
-  const gateway = createWhatsApp(whatsapp, q, audit);
+  const gateway = createWhatsApp(whatsapp, q, audit, () => setting('whatsapp'));
 
   function notify(patientId, requestId, kind, body, channel = 'whatsapp') {
     const add = (ch, delivery) => q.run('INSERT INTO notifications(patient_id,request_id,channel,kind,body,delivery,created_at) VALUES(?,?,?,?,?,?,?)', patientId, requestId, ch, kind, body, delivery, now());
@@ -73,7 +74,7 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true, 
   }
 
   const requestSelect = `SELECT r.*, f.name facility_name, f.governorate, f.whatsapp facility_whatsapp, f.window_label,
-    p.name patient_name, p.national_id, p.phone patient_phone FROM requests r JOIN facilities f ON f.id=r.facility_id JOIN patients p ON p.id=r.patient_id`;
+    p.name patient_name, p.national_id, COALESCE(NULLIF(p.whatsapp,''), p.phone) patient_phone FROM requests r JOIN facilities f ON f.id=r.facility_id JOIN patients p ON p.id=r.patient_id`;
   const documentView = (d) => ({ id: d.id, kind: d.kind, filename: d.filename, mime: d.mime, size: d.size, expiresOn: d.expires_on, createdAt: d.created_at, expired: !!d.expires_on && d.expires_on < ammanDate() });
   const withDetail = (r) => ({
     ...r,
@@ -203,6 +204,7 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true, 
     demo,
     governorates: GOVERNORATES,
     maxAdvanceDays: setting('service').maxAdvanceDays,
+    whatsappSender: setting('whatsapp').senderNumber,
     demoPatients: demo ? q.all("SELECT national_id nationalId,name FROM patients WHERE is_demo=1 AND national_id NOT LIKE 'DEMO%'") : [],
   }));
   route('POST', '/api/auth/demo', null, ({ body }) => {
@@ -237,11 +239,17 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true, 
   route('POST', '/api/auth/logout', ['patient', ...STAFF], ({ who }) => { q.run('DELETE FROM sessions WHERE token_hash=?', sha(who.token)); return {}; });
 
   route('GET', '/api/me', ['patient', ...STAFF], ({ who }) => who.role === 'patient'
-    ? { role: 'patient', name: who.patient.name, nationalId: who.patient.national_id, phone: who.patient.phone, consented: !!who.patient.consent_at, unread: q.get("SELECT COUNT(*) n FROM notifications WHERE patient_id=? AND channel='app' AND read_at IS NULL", who.id).n }
+    ? { role: 'patient', name: who.patient.name, nationalId: who.patient.national_id, phone: who.patient.phone, whatsapp: who.patient.whatsapp || '', consented: !!who.patient.consent_at, unread: q.get("SELECT COUNT(*) n FROM notifications WHERE patient_id=? AND channel='app' AND read_at IS NULL", who.id).n }
     : { role: who.role, name: who.user.name, username: who.user.username, facility: who.user.facility_id ? facility(who.user.facility_id) : null });
   route('POST', '/api/me/consent', ['patient'], ({ who }) => { q.run('UPDATE patients SET consent_at=? WHERE id=?', now(), who.id); return {}; });
 
-  route('GET', '/api/facilities', ['patient', ...STAFF], () => q.all(`SELECT id,name,type,sector,governorate,district,address,phone,whatsapp,window_label,work_hours,lead_days,closed_days,enabled,busy,busy_note FROM facilities WHERE deleted=0 ORDER BY enabled DESC, name`));
+  route('POST', '/api/me/whatsapp', ['patient'], ({ who, body }) => {
+    const number = normalizeMobile(str(body.number, 30)) || fail(400, 'رقم الواتساب غير صحيح. مثال: 0791234567');
+    q.run('UPDATE patients SET whatsapp=? WHERE id=?', number, who.id);
+    return { whatsapp: number };
+  });
+
+  route('GET', '/api/facilities', ['patient', ...STAFF],() => q.all(`SELECT id,name,type,sector,governorate,district,address,phone,whatsapp,window_label,work_hours,lead_days,closed_days,enabled,busy,busy_note FROM facilities WHERE deleted=0 ORDER BY enabled DESC, name`));
   route('POST', '/api/facilities/:id/interest', ['patient'], ({ who, id }) => { facility(id); q.run('INSERT OR IGNORE INTO interest VALUES(?,?,?)', id, who.id, now()); return {}; });
   route('GET', '/api/payment-methods', ['patient', ...STAFF], () => Object.entries(setting('payments')).filter(([, v]) => v.enabled).map(([method, v]) => ({ method, mode: v.mode || null })));
 
@@ -280,6 +288,7 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true, 
 
   route('GET', '/api/requests', ['patient'], ({ who }) => q.all(requestSelect + ' WHERE r.patient_id=? ORDER BY r.id DESC', who.id).map(withDetail));
   route('POST', '/api/requests', ['patient'], ({ who, body }) => {
+    if (!who.patient.whatsapp) fail(400, 'أدخل رقم الواتساب قبل إرسال الطلب');
     const f = facility(int(body.facilityId, 1, 1e9, 'المنشأة'));
     if (!f.enabled) fail(409, 'الخدمة غير مفعّلة في هذه المنشأة');
     if (f.busy) fail(409, f.busy_note || 'الصيدلية مشغولة حالياً ولا تستقبل طلبات جديدة');
@@ -480,8 +489,18 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true, 
   route('DELETE', '/api/admin/reminders/:id', ['admin'], ({ who, id }) => { q.run('DELETE FROM reminder_rules WHERE id=?', id); audit(who.user.username, 'reminder_delete', String(id)); return {}; });
   route('POST', '/api/admin/reminders/run', ['admin'], ({ who }) => { const sent = runReminders({ ignoreHour: true }); audit(who.user.username, 'reminder_run', String(sent)); return { sent }; });
 
-  route('GET', '/api/admin/settings', ['admin'], () => ({ payments: setting('payments'), service: setting('service') }));
+  route('GET', '/api/admin/settings', ['admin'], () => ({ payments: setting('payments'), service: setting('service'), whatsapp: { ...setting('whatsapp'), ...gateway.status() } }));
   route('PUT', '/api/admin/settings', ['admin'], ({ who, body }) => {
+    if (body.whatsapp) {
+      const w = body.whatsapp;
+      const typed = str(w.senderNumber, 30);
+      const senderNumber = typed ? normalizeMobile(typed, { landline: true }) || fail(400, 'رقم المرسل غير صحيح') : '';
+      const phoneNumberId = str(w.phoneNumberId, 40);
+      // Goes into the gateway URL, so digits only.
+      if (phoneNumberId && !/^\d{5,30}$/.test(phoneNumberId)) fail(400, 'معرّف رقم الهاتف (Phone Number ID) أرقام فقط');
+      saveSetting('whatsapp', { enabled: !!w.enabled, senderNumber, phoneNumberId });
+      audit(who.user.username, 'whatsapp_sender', `${senderNumber || '—'} ${w.enabled ? 'enabled' : 'disabled'}`);
+    }
     if (body.payments) {
       const next = setting('payments');
       for (const [method, config] of Object.entries(next)) {
@@ -584,7 +603,7 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true, 
   const server = http.createServer(handle);
   const timer = setInterval(() => { try { runReminders(); } catch (e) { console.error(e); } }, 60_000);
   timer.unref();
-  return { server, q, runReminders, flushWhatsApp: gateway.flush, close:() => { clearInterval(timer); server.close(); q.close(); } };
+  return { server, q, runReminders, flushWhatsApp: gateway.flush, whatsappStatus: gateway.status, close: () =>{ clearInterval(timer); server.close(); q.close(); } };
 }
 
 if (require.main === module) {
@@ -592,7 +611,7 @@ if (require.main === module) {
   const app = createApp({ demo, dataDir: process.env.DATA_DIR || undefined });
   const port = Number(process.env.PORT) || 4600;
   const host = process.env.HOST || '127.0.0.1';
-  app.server.listen(port, host, () => console.log(`Whats Thru on http://${host}:${port} ${demo ? '(demo mode)' : ''} | WhatsApp ${whatsappFromEnv() ? 'connected' : 'not configured'}`));
+  app.server.listen(port, host, () => console.log(`Whats Thru on http://${host}:${port} ${demo ? '(demo mode)' : ''} | WhatsApp ${app.whatsappStatus().connected ? 'connected' : 'not configured'}`));
 }
 
 module.exports = { createApp };

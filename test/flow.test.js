@@ -6,6 +6,7 @@ const os = require('os');
 const path = require('path');
 const { createApp } = require('../server/app');
 const { ammanDate, addDays, weekday } = require('../server/db');
+const { normalizeMobile } = require('../public/js/phone');
 const config = require('../config/demo.json');
 
 test('patient to pharmacy to admin flow', async (t) => {
@@ -57,12 +58,26 @@ test('patient to pharmacy to admin flow', async (t) => {
   while ([5, 6].includes(weekday(date))) date = addDays(date, 1);
   assert.equal((await call('POST', 'requests', patient, { facilityId: target.id, dispenseDate: addDays(ammanDate(), 1), documentIds: ids })).status, 400, 'lead time enforced');
   assert.equal((await call('POST', 'requests', patient, { facilityId: target.id, dispenseDate: date, documentIds: ids.slice(0, 2) })).status, 400, 'documents enforced');
+  // Phone entry: local Jordanian forms get +962; the number is required before a request.
+  for (const typed of ['0791234567', '791234567', '+962 79 123 4567', '00962791234567', '9620791234567', '٠٧٩١٢٣٤٥٦٧']) assert.equal(normalizeMobile(typed), '+962791234567', typed);
+  assert.equal(normalizeMobile('+44 7911 123456'), '+447911123456');
+  for (const typed of ['0612345678', '079123', 'abc', '']) assert.equal(normalizeMobile(typed), null, typed);
+  assert.equal((await call('POST', 'requests', patient, { facilityId: target.id, dispenseDate: date, documentIds: ids })).status, 400, 'WhatsApp number required');
+  assert.equal((await call('POST', 'me/whatsapp', patient, { number: '12' })).status, 400);
+  assert.equal((await call('POST', 'me/whatsapp', patient, { number: '079 123 4567' })).data.whatsapp, '+962791234567');
+
+  // The admin's sender setting decides which WhatsApp number sends.
+  assert.equal((await call('PUT', 'admin/settings', sweileh, { whatsapp: { enabled: true } })).status, 403);
+  assert.equal((await call('PUT', 'admin/settings', admin, { whatsapp: { enabled: true, phoneNumberId: '1/../x' } })).status, 400);
+  assert.equal((await call('PUT', 'admin/settings', admin, { whatsapp: { enabled: true, senderNumber: '065344158', phoneNumberId: '555666777' } })).status, 200);
+  assert.equal((await call('GET', 'config')).data.whatsappSender, '+96265344158');
+
   const created = await call('POST', 'requests', patient, { facilityId: target.id, dispenseDate: date, documentIds: ids });
   assert.equal(created.status, 200, JSON.stringify(created.data));
   const id = created.data.id;
   await app.flushWhatsApp();
   assert.equal(outbox.length, 1, 'submission confirmation sent once');
-  assert.equal(outbox[0].url, 'https://graph.facebook.com/v27.0/123/messages');
+  assert.equal(outbox[0].url, 'https://graph.facebook.com/v27.0/555666777/messages');
   assert.equal(outbox[0].auth, 'Bearer test-token');
   assert.equal(outbox[0].body.to, '962790000000', 'sample patients only reach the test recipient');
   assert.equal(outbox[0].body.template.name, 'wt_request_received');
@@ -99,6 +114,7 @@ test('patient to pharmacy to admin flow', async (t) => {
   const second = await call('POST', 'requests', other, { facilityId: target.id, dispenseDate: date, documentIds: [] });
   assert.equal(second.status, 400);
   await call('POST', 'me/consent', other, {});
+  await call('POST', 'me/whatsapp', other, { number: '0781234567' });
   const otherIds = [];
   for (const kind of ['prescription', 'insurance', 'white_card']) otherIds.push((await call('POST', 'documents', other, { kind, filename: kind + '.png', data: png })).data.id);
   const third = await call('POST', 'requests', other, { facilityId: target.id, dispenseDate: date, documentIds: otherIds });

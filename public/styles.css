@@ -27,6 +27,7 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #8ac99a; outline-offset: 1px; }
 input, select, textarea { font: inherit; width: 100%; padding: 9px 11px; border: 1px solid #c5d0c8; border-radius: 10px; background: #fff; min-height: 42px; }
 input[type=checkbox] { width: 20px; height: 20px; min-height: 0; }
+.phone { display: flex; gap: 8px; align-items: center; max-width: 340px; } .phone .prefix { font-weight: 700; } .phone [hidden] { display: none; }
 label.field { display: block; margin-bottom: 10px; } label.field > span { display: block; font-size: .85rem; color: var(--muted); margin-bottom: 3px; }
 label.check { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
 .filters { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }

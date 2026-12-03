@@ -3,7 +3,7 @@ const adminState = { range: { from: '', to: '', governorate: '', facilityId: '' 
 
 async function adminView() {
   const tab = state.tab || 'dashboard';
-  shell([['dashboard', 'لوحة المؤشرات'], ['requests', 'الطلبات'], ['facilities', 'المنشآت والواتساب'], ['reminders', 'التذكيرات'], ['settings', 'الدفع والإعدادات'], ['users', 'المستخدمون'], ['audit', 'سجل العمليات']], tab, state.me.name);
+  shell([['dashboard', 'لوحة المؤشرات'], ['requests', 'الطلبات'], ['facilities', 'المنشآت والواتساب'], ['reminders', 'التذكيرات'], ['settings', 'واتساب والدفع والإعدادات'], ['users', 'المستخدمون'], ['audit', 'سجل العمليات']], tab, state.me.name);
   const screens = { dashboard: dashboardScreen, requests: adminRequestsScreen, facilities: facilitiesScreen, reminders: remindersScreen, settings: settingsScreen, users: usersScreen, audit: auditScreen };
   return screens[tab]();
 }
@@ -185,7 +185,17 @@ async function remindersScreen() {
 
 /* ---------- Payments and service settings ---------- */
 async function settingsScreen() {
-  const { payments, service } = await api('admin/settings');
+  const { payments, service, whatsapp } = await api('admin/settings');
+  const sender = {
+    enabled: el('input', { type: 'checkbox', checked: whatsapp.enabled }),
+    senderNumber: el('input', { type: 'tel', dir: 'ltr', value: whatsapp.senderNumber, placeholder: '+962 7X XXX XXXX' }),
+    phoneNumberId: el('input', { inputmode: 'numeric', dir: 'ltr', value: whatsapp.phoneNumberId }),
+  };
+  const senderCard = el('div', { class: 'card' }, el('h2', {}, 'رقم واتساب الموحّد للمرسل'),
+    whatsapp.connected ? badge('مربوط: الإرسال مفعّل', 'good') : badge(!whatsapp.tokenOnServer ? 'غير مربوط: رمز الوصول غير مضبوط على الخادم' : 'غير مرسِل: فعّل الإرسال وأدخل معرّف رقم الهاتف', 'warn'),
+    el('p', { class: 'muted' }, 'رقم واحد تصل منه رسائل جميع المراجعين. تغيير الرقم المعروض وحده لا يغيّر المرسل: أدخل معه معرّف الرقم (Phone Number ID) من حساب Meta للأعمال. رمز الوصول السري لا يُدخل هنا.'),
+    el('label', { class: 'check' }, sender.enabled, el('span', {}, 'إرسال رسائل واتساب التلقائية')),
+    el('div', { class: 'filters' }, field('رقم المرسل (يظهر للمراجع)', sender.senderNumber), field('معرّف رقم الهاتف (Phone Number ID)', sender.phoneNumberId)));
   const fieldNames = { billerCode: 'رمز المفوتر (Biller Code)', serviceType: 'نوع الخدمة', merchantId: 'معرّف التاجر (Merchant ID)' };
   const controls = {};
   const cards = Object.entries(payments).map(([method, config]) => {
@@ -198,11 +208,13 @@ async function settingsScreen() {
   const inputs = Object.fromEntries(Object.keys(names).map((k) => [k, el('input', { type: 'number', value: String(service[k]) })]));
   show(el('form', { onsubmit: act(async () => {
     await api('admin/settings', { method: 'PUT', body: {
+      whatsapp: { enabled: sender.enabled.checked, senderNumber: sender.senderNumber.value, phoneNumberId: sender.phoneNumberId.value },
       payments: Object.fromEntries(Object.entries(controls).map(([m, c]) => [m, Object.fromEntries(Object.entries(c).map(([k, v]) => [k, k === 'enabled' ? v.checked : v.value]))])),
       service: Object.fromEntries(Object.entries(inputs).map(([k, v]) => [k, Number(v.value)])),
     } });
+    state.config = await api('config');
     toast('تم حفظ الإعدادات'); render();
-  }) }, el('h1', {}, 'قنوات الدفع'), el('div', { class: 'notice warn' }, 'المفاتيح السرية للبوابات لا تُدخل هنا؛ تُحفظ في إعدادات الخادم عند الربط الحقيقي.'),
+  }) }, el('h1', {}, 'واتساب'), senderCard, el('h1', {}, 'قنوات الدفع'), el('div', { class: 'notice warn' }, 'المفاتيح السرية للبوابات لا تُدخل هنا؛ تُحفظ في إعدادات الخادم عند الربط الحقيقي.'),
   el('div', { class: 'two' }, cards), el('div', { class: 'card' }, el('h2', {}, 'إعدادات الخدمة'), el('div', { class: 'filters' }, Object.entries(inputs).map(([k, v]) => field(names[k], v)))),
   el('button', { type: 'submit' }, 'حفظ')));
 }

@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS users(
   facility_id INTEGER REFERENCES facilities(id), pass_salt TEXT NOT NULL, pass_hash TEXT NOT NULL, active INTEGER NOT NULL DEFAULT 1);
 CREATE TABLE IF NOT EXISTS patients(
   id INTEGER PRIMARY KEY, national_id TEXT UNIQUE NOT NULL, name TEXT NOT NULL, phone TEXT NOT NULL,
-  consent_at TEXT, is_demo INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL);
+  consent_at TEXT, is_demo INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL, whatsapp TEXT);
 CREATE TABLE IF NOT EXISTS sessions(token_hash TEXT PRIMARY KEY, kind TEXT NOT NULL, ref_id INTEGER NOT NULL, expires_at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS documents(
   id INTEGER PRIMARY KEY, patient_id INTEGER NOT NULL REFERENCES patients(id), kind TEXT NOT NULL, filename TEXT NOT NULL,
@@ -118,7 +118,11 @@ function openDatabase({ dataDir, demo }) {
     },
     close: () => db.close(),
   };
+  // Databases created before patients gave their own WhatsApp number.
+  if (!q.all('PRAGMA table_info(patients)').some((c) => c.name === 'whatsapp')) db.exec('ALTER TABLE patients ADD COLUMN whatsapp TEXT');
   if (!q.get('SELECT 1 FROM settings WHERE key=?', 'seeded')) q.tx(() => seed(q, demo));
+  // The single sender number for every patient message, set by the admin.
+  q.run('INSERT OR IGNORE INTO settings VALUES(?,?)', 'whatsapp', JSON.stringify({ enabled: true, senderNumber: '', phoneNumberId: '' }));
   return q;
 }
 

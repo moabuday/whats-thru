@@ -1,5 +1,5 @@
 'use strict';
-const freshWizard = () => ({ step: 1, facility: null, docs: new Set(), date: '', note: '', proxy: '' });
+const freshWizard = () => ({ step: 1, facility: null, docs: new Set(), date: '', note: '', proxy: '', phone: null });
 const freshFilters = () => ({ governorate: '', type: '', district: '', sector: 'moh', text: '', enabledOnly: true, limit: 24 });
 let wizard = freshWizard();
 let filters = freshFilters();
@@ -27,6 +27,35 @@ function consentScreen() {
     el('p', {}, 'تُستخدم بياناتك لإرسال إشعارات الطلب (داخل التطبيق وعبر واتساب على رقم هاتفك) وتذكيرك بموعد الصرف القادم. يمكنك حذف أي وثيقة غير مرتبطة بطلب قائم.'),
     el('label', { class: 'check' }, agree, el('span', {}, 'أوافق على حفظ وثائقي واستخدامها لهذه الخدمة')), button));
 }
+
+// The +962 prefix is shown for the patient; they may type 079..., 79..., or a full +country number.
+function whatsappField(initial, onType = () => {}) {
+  const shown = (n) => String(n || '').replace(/^\+962/, '');
+  const prefix = el('span', { class: 'prefix' }, '+962');
+  const input = el('input', { type: 'tel', inputmode: 'tel', autocomplete: 'tel', maxlength: 20, dir: 'ltr', placeholder: '79 123 4567', 'aria-label': 'رقم الواتساب', value: shown(initial) });
+  const hint = el('div', { class: 'muted', 'aria-live': 'polite' });
+  const update = () => {
+    const number = normalizeMobile(input.value);
+    prefix.hidden = /^\s*(\+|00|962)/.test(input.value);
+    hint.replaceChildren(...(number ? ['سيصلك واتساب على ', ltr(number)] : [input.value.trim() ? 'أكمل الرقم، مثال: 0791234567' : 'اكتب رقمك مثل 0791234567 أو 791234567']));
+  };
+  input.addEventListener('input', () => { onType(input.value); update(); });
+  input.addEventListener('change', () => { const n = normalizeMobile(input.value); if (n) { input.value = shown(n); onType(input.value); update(); } });
+  update();
+  const card = el('div', { class: 'card' },
+    el('div', { class: 'row between' }, el('h2', {}, 'رقم الواتساب'), badge('مطلوب', 'warn')),
+    el('p', { class: 'muted' }, 'نرسل عليه تأكيد الطلب وإشعار جاهزية العلاج واستلامه.', state.config.whatsappSender ? [' تصلك الرسائل من الرقم ', ltr(state.config.whatsappSender)] : null),
+    el('div', { class: 'phone', dir: 'ltr' }, prefix, input), hint);
+  return {
+    card,
+    async save() {
+      if (!normalizeMobile(input.value)) { input.focus(); throw new Error('أدخل رقم واتساب صحيحاً، مثال: 0791234567'); }
+      state.me.whatsapp = (await api('me/whatsapp', { method: 'POST', body: { number: input.value } })).whatsapp;
+    },
+  };
+}
+// Suggest the number already on file when it is a usable Jordanian mobile.
+const savedNumber = () => state.me.whatsapp || normalizeMobile(state.me.phone) || '';
 
 function facilityPicker(onPick) {
   let all = [];
@@ -137,12 +166,14 @@ async function newRequestScreen() {
   if (wizard.step === 2) {
     const documents = await api('documents');
     preselect(documents, wizard.docs);
-    return show(steps, chosen, documentPicker(documents, wizard.docs, () => go(2)),
-      el('button', { onclick: () => {
+    const phone = whatsappField(wizard.phone ?? savedNumber(), (v) => { wizard.phone = v; });
+    return show(steps, chosen, phone.card, documentPicker(documents, wizard.docs, () => go(2)),
+      el('button', { onclick: act(async () => {
         const missing = REQUIRED_DOCS.filter((k) => !documents.some((d) => d.kind === k && wizard.docs.has(d.id)));
-        if (missing.length) return toast('ناقص: ' + missing.map((k) => L.doc[k]).join('، '), true);
+        if (missing.length) throw new Error('ناقص: ' + missing.map((k) => L.doc[k]).join('، '));
+        await phone.save();
         go(3);
-      } }, 'التالي'));
+      }) }, 'التالي'));
   }
   const f = wizard.facility;
   const closed = f.closed_days ? f.closed_days.split(',').map((d) => L.days[d]) : [];
@@ -157,6 +188,7 @@ async function newRequestScreen() {
     render();
   }) },
   field(`موعد الصرف (قبل ${f.lead_days} أيام على الأقل${closed.length ? '، العطلة: ' + closed.join(' و') : ''})`, date),
+  el('p', {}, 'رسائل واتساب إلى ', ltr(state.me.whatsapp), ' ', el('button', { type: 'button', class: 'ghost small', onclick: () => go(2) }, 'تعديل الرقم')),
   field('من سيستلم نيابة عنك؟ (اختياري)', proxy), field('ملاحظة للصيدلي (اختياري)', note),
   el('div', { class: 'row' }, el('button', { type: 'submit' }, 'إرسال الطلب'), el('button', { type: 'button', class: 'ghost', onclick: () => go(2) }, 'رجوع'))));
 }
@@ -216,7 +248,9 @@ async function myRequestsScreen() {
 
 async function documentsScreen() {
   const documents = await api('documents');
-  show(el('h1', {}, 'وثائقي المحفوظة'),
+  const phone = whatsappField(savedNumber());
+  phone.card.append(el('p', {}, el('button', { onclick: act(async () => { await phone.save(); toast('تم حفظ رقم الواتساب'); render(); }) }, 'حفظ الرقم')));
+  show(phone.card, el('h1', {}, 'وثائقي المحفوظة'),
     table(['النوع', 'الملف', 'الصلاحية', ''], documents.map((d) => [L.doc[d.kind], d.filename, d.expired ? badge('منتهية', 'bad') : d.expiresOn || '—',
       el('div', { class: 'row' }, el('button', { class: 'ghost small', onclick: act(() => openDocument(d)) }, 'عرض'),
         el('button', { class: 'danger small', onclick: act(async () => { if (!confirm('حذف الوثيقة؟')) return; await api(`documents/${d.id}`, { method: 'DELETE' }); render(); }) }, 'حذف'))]), 'لم تحفظ أي وثيقة بعد.'),
