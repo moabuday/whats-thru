@@ -237,7 +237,7 @@
         r.collected_at = now();
         db.refills = db.refills.filter((x) => !(x.patient_id === r.patient_id && x.facility_id === r.facility_id));
         db.refills.push({ patient_id: r.patient_id, facility_id: r.facility_id, next_date: addDays(day(), db.settings.service.refillIntervalDays) });
-        notify(r.patient_id, 'collected', 'شكراً لاستخدامك خدمة واتس ثرو. نتمنى لك دوام الصحة والعافية.');
+        notify(r.patient_id, 'collected', `تم استلام علاجك للطلب رقم ${r.code}. شكراً لاستخدامك خدمة واتس ثرو، نتمنى لك دوام الصحة والعافية.`);
       }
       r.status = { review: 'in_review', prepare: 'preparing', needs_info: 'needs_info', reject: 'rejected', ready: 'ready', collect: 'collected' }[body.action];
       if (['needs_info', 'reject'].includes(body.action)) notify(r.patient_id, r.status, `بخصوص طلبك ${r.code}: ${body.note}`);

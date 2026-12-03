@@ -176,7 +176,7 @@ async function remindersScreen() {
   show(el('div', { class: 'row between' }, el('h1', {}, 'إعدادات التذكير'), el('div', { class: 'row' },
     el('button', { class: 'ghost', onclick: act(async () => { const r = await api('admin/reminders/run', { method: 'POST', body: {} }); toast(`أُنشئ ${r.sent} تذكير`); }) }, 'تشغيل تذكيرات اليوم الآن'),
     el('button', { onclick: () => reminderForm(null, places) }, 'إضافة تذكير'))),
-  el('div', { class: 'notice' }, 'إذا كان للمنشأة قواعد خاصة فإنها تحل محل القاعدة العامة. تُحسب مواعيد الصرف القادمة من تاريخ آخر استلام. بوابة واتساب/الرسائل غير مربوطة بعد: تظهر التذكيرات داخل التطبيق فقط.'),
+  el('div', { class: 'notice' }, 'إذا كان للمنشأة قواعد خاصة فإنها تحل محل القاعدة العامة. تُحسب مواعيد الصرف القادمة من تاريخ آخر استلام. إرسال التذكيرات عبر واتساب أو الرسائل النصية غير مربوط بعد: تظهر التذكيرات داخل التطبيق فقط.'),
   el('div', { class: 'card' }, table(['المنشأة', 'قبل (يوم)', 'الساعة', 'القناة', 'النص', 'الحالة', ''], rules.map((r) => [r.facility_name || 'عامة', r.days_before, ltr(String(r.send_hour).padStart(2, '0') + ':00'), L.channel[r.channel], r.template,
     r.enabled ? badge('مفعّلة', 'good') : badge('متوقفة', 'off'),
     el('div', { class: 'row' }, el('button', { class: 'small', onclick: () => reminderForm(r, places) }, 'تعديل'),

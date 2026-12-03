@@ -40,8 +40,26 @@ Demo staff accounts are in `config/demo.json`. To start over with fresh demo dat
 
 - **Sanad sign-in:** `POST /api/auth/sanad` accepts an HMAC-signed assertion (`SANAD_SHARED_SECRET`, link `#sanad=<assertion>`). It is a placeholder until Sanad's real protocol is known.
 - **eFawateercom, Apple Pay, Google Pay:** simulated. No money moves. Switching a channel to "live" blocks it until a real gateway is integrated.
-- **WhatsApp and SMS:** messages are recorded but not sent. Pharmacists and patients can open a prefilled WhatsApp chat by hand.
+- **WhatsApp:** automatic messages for request submitted, medicines ready and medicines received are built in but stay off until configured (see below). Reminders, other messages and SMS are recorded but not sent. The online demo never sends anything.
 - **Dashboard history:** generated demo data, removable from the dashboard. "Hours saved" rests on the two waiting-time assumptions in settings.
+
+## Turn on WhatsApp messages
+
+Uses Meta's [WhatsApp Cloud API](https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages).
+
+1. In Meta for Developers, create an app with the WhatsApp product, and register the sender number under a WhatsApp Business account.
+2. Create three templates, category **Utility**, language **Arabic (`ar`)**, with numbered variables, and wait for approval:
+
+| Template name | Text |
+|---|---|
+| `wt_request_received` | مرحباً {{1}}، استلمنا طلبك رقم {{2}} لدى {{3}}. سنعلمك عند جاهزية العلاج. |
+| `wt_medicines_ready` | مرحباً {{1}}، علاجك للطلب رقم {{2}} جاهز للاستلام من {{3}} بتاريخ {{4}}. التفاصيل في التطبيق. |
+| `wt_medicines_received` | مرحباً {{1}}، تم استلام علاجك للطلب رقم {{2}} من {{3}}. نتمنى لك دوام الصحة والعافية. |
+
+3. Copy `.env.example` to `.env`, fill in the permanent access token and phone number ID, and run `npm start`. The start-up line should say `WhatsApp connected`. Never commit `.env`.
+4. In demo mode, sample patients have made-up numbers: their messages go only to `WHATSAPP_TEST_RECIPIENT` (your own phone), and are not sent if it is empty.
+
+The pharmacy's request screen shows each message's state. "Accepted by WhatsApp" does not prove it reached the phone; that needs Meta's delivery webhooks, which are not built yet, and neither is automatic retry. Failures appear in the admin audit log. Patients agree to WhatsApp updates on the consent screen.
 
 ## To confirm with the Ministry
 

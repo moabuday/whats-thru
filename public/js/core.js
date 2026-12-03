@@ -8,6 +8,7 @@ const L = {
   doc: { prescription: 'الوصفة الطبية', insurance: 'التأمين الصحي أو الإعفاء', white_card: 'الكرت الأبيض أو التحويلة', report: 'تقارير طبية (إن وجدت)' },
   method: { efawateercom: 'إي فواتيركم', applepay: 'Apple Pay', googlepay: 'Google Pay', cash: 'نقداً عند الشباك' },
   channel: { whatsapp: 'واتساب', sms: 'رسالة نصية', app: 'إشعار داخل التطبيق' },
+  delivery: { queued: 'بانتظار الإرسال', sending: 'قيد الإرسال', sent: 'قبِلها واتساب للإرسال', failed: 'تعذر الإرسال', not_connected: 'لم تُرسل (واتساب غير مربوط)' },
   days: ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'],
 };
 const REQUIRED_DOCS = ['prescription', 'insurance', 'white_card'];

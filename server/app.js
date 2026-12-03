@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { openDatabase, hashPassword, ammanDate, ammanHour, addDays, weekday, GOVERNORATES } = require('./db');
+const { createWhatsApp, whatsappFromEnv } = require('./whatsapp');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const DOC_KINDS = ['prescription', 'insurance', 'white_card', 'report'];
@@ -30,7 +31,7 @@ function sniff(buf) {
   return null;
 }
 
-function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true } = {}) {
+function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true, whatsapp = whatsappFromEnv() } = {}) {
   const q = openDatabase({ dataDir, demo });
 
   // Uploaded medical documents are encrypted at rest. In production the key must come from a secret store.
@@ -45,11 +46,13 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true }
   const audit = (actor, action, detail = '') => q.run('INSERT INTO audit(actor,action,detail,at) VALUES(?,?,?,?)', actor, action, detail, now());
   const facility = (id) => q.get('SELECT * FROM facilities WHERE id=? AND deleted=0', id) || fail(404, 'المنشأة غير موجودة');
 
+  const gateway = createWhatsApp(whatsapp, q, audit);
+
   function notify(patientId, requestId, kind, body, channel = 'whatsapp') {
     const add = (ch, delivery) => q.run('INSERT INTO notifications(patient_id,request_id,channel,kind,body,delivery,created_at) VALUES(?,?,?,?,?,?,?)', patientId, requestId, ch, kind, body, delivery, now());
     add('app', 'delivered');
-    // No WhatsApp or SMS gateway is connected yet: the message is recorded, not sent.
-    if (channel !== 'app') add(channel, 'not_connected');
+    // WhatsApp rows are queued and sent after the transaction commits. SMS has no gateway yet.
+    if (channel !== 'app') add(channel, channel === 'whatsapp' ? gateway.initialDelivery(kind, patientId) : 'not_connected');
   }
 
   function newSession(kind, refId, hours) {
@@ -377,7 +380,8 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true }
   route('GET', '/api/staff/requests/:id', STAFF, ({ who, id }) => {
     const r = staffRequest(who, id);
     audit(who.user.username, 'view_request', r.code);
-    return { ...withDetail(r), history: q.all('SELECT id,code,status,dispense_date,medicines,created_at FROM requests WHERE patient_id=? AND facility_id=? AND id<>? ORDER BY id DESC LIMIT 12', r.patient_id, r.facility_id, id) };
+    const messages = q.all("SELECT kind,delivery,created_at FROM notifications WHERE request_id=? AND channel='whatsapp' ORDER BY id", id);
+    return { ...withDetail(r), messages, history: q.all('SELECT id,code,status,dispense_date,medicines,created_at FROM requests WHERE patient_id=? AND facility_id=? AND id<>? ORDER BY id DESC LIMIT 12', r.patient_id, r.facility_id, id) };
   });
   route('POST', '/api/staff/requests/:id/action', STAFF, ({ who, id, body }) => {
     const r = staffRequest(who, id);
@@ -412,7 +416,7 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true }
         }
         q.run('UPDATE requests SET collected_at=? WHERE id=?', now(), id);
         q.run('INSERT INTO refills VALUES(?,?,?) ON CONFLICT(patient_id,facility_id) DO UPDATE SET next_date=excluded.next_date', r.patient_id, r.facility_id, addDays(ammanDate(), setting('service').refillIntervalDays));
-        notify(r.patient_id, id, status, 'شكراً لاستخدامك خدمة واتس ثرو. نتمنى لك دوام الصحة والعافية.');
+        notify(r.patient_id, id, status, `تم استلام علاجك للطلب رقم ${r.code} من ${r.facility_name}. شكراً لاستخدامك خدمة واتس ثرو، نتمنى لك دوام الصحة والعافية.`);
       }
       q.run('UPDATE requests SET status=? WHERE id=?', status, id);
       event(id, who.user.username, status, note);
@@ -560,6 +564,8 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true }
         if (match.roles && !match.roles.includes(who.role)) fail(403, 'لا تملك صلاحية');
         const body = ['POST', 'PUT', 'PATCH'].includes(req.method) ? await readBody(req) : {};
         const result = match.handler({ who, body, query: url.searchParams, id: Number(match.regex.exec(url.pathname)[1]) });
+        // The reply does not wait for WhatsApp.
+        if (req.method === 'POST') gateway.flush();
         if (result.file) { res.writeHead(200, { 'Content-Type': result.mime, 'Cache-Control': 'no-store' }); return res.end(result.file); }
         return send(200, result);
       }
@@ -578,7 +584,7 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true }
   const server = http.createServer(handle);
   const timer = setInterval(() => { try { runReminders(); } catch (e) { console.error(e); } }, 60_000);
   timer.unref();
-  return { server, q, runReminders, close: () => { clearInterval(timer); server.close(); q.close(); } };
+  return { server, q, runReminders, flushWhatsApp: gateway.flush, close:() => { clearInterval(timer); server.close(); q.close(); } };
 }
 
 if (require.main === module) {
@@ -586,7 +592,7 @@ if (require.main === module) {
   const app = createApp({ demo, dataDir: process.env.DATA_DIR || undefined });
   const port = Number(process.env.PORT) || 4600;
   const host = process.env.HOST || '127.0.0.1';
-  app.server.listen(port, host, () => console.log(`Whats Thru on http://${host}:${port} ${demo ? '(demo mode)' : ''}`));
+  app.server.listen(port, host, () => console.log(`Whats Thru on http://${host}:${port} ${demo ? '(demo mode)' : ''} | WhatsApp ${whatsappFromEnv() ? 'connected' : 'not configured'}`));
 }
 
 module.exports = { createApp };

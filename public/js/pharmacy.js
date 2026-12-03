@@ -61,7 +61,8 @@ async function requestDialog(id) {
       el('button', { onclick: (e) => send('collect', { cashReceived: cash.checked })(e) }, 'تسليم العلاج')) : null,
     r.medicines && !can('submitted', 'in_review', 'preparing') ? el('p', {}, el('b', {}, 'العلاج: '), r.medicines) : null,
     r.patient_phone ? el('p', {}, el('a', { class: 'button ghost', target: '_blank', rel: 'noopener', href: waLink(r.patient_phone, message) }, 'إرسال رسالة للمراجع عبر واتساب')) : null,
-    el('h3', {}, 'سجل الطلب'), el('ul', { class: 'timeline' }, r.events.map((e) => el('li', {}, `${L.status[e.status] || e.status} · ${when(e.at)} · ${e.actor}${e.note ? ' · ' + e.note : ''}`))),
+    r.messages?.length ? [el('h3', {}, 'رسائل واتساب التلقائية'), el('ul', { class: 'timeline' }, r.messages.map((x) => el('li', {}, `${L.status[x.kind] || x.kind} · ${when(x.created_at)} · ${L.delivery[x.delivery] || x.delivery}`)))] : null,
+    el('h3', {}, 'سجل الطلب'),el('ul', { class: 'timeline' }, r.events.map((e) => el('li', {}, `${L.status[e.status] || e.status} · ${when(e.at)} · ${e.actor}${e.note ? ' · ' + e.note : ''}`))),
     el('h3', {}, 'سجل المراجع في هذه الصيدلية'),
     table(['الطلب', 'الموعد', 'الحالة', 'العلاج'], r.history.map((h) => [ltr(h.code), ltr(h.dispense_date), statusBadge(h.status), h.medicines || '—']), 'لا توجد طلبات سابقة'));
 }

@@ -10,7 +10,15 @@ const config = require('../config/demo.json');
 
 test('patient to pharmacy to admin flow', async (t) => {
   const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'wt-'));
-  const app = createApp({ dataDir, demo: true });
+  // A fake gateway: the test never contacts WhatsApp, whatever the environment holds.
+  const outbox = [];
+  let gatewayDown = false;
+  const fakeFetch = async (url, init) => {
+    if (gatewayDown) return new Response(JSON.stringify({ error: { code: 1 } }), { status: 500 });
+    outbox.push({ url, auth: init.headers.Authorization, body: JSON.parse(init.body) });
+    return new Response(JSON.stringify({ messages: [{ id: 'wamid.test', message_status: 'accepted' }] }), { status: 200 });
+  };
+  const app = createApp({ dataDir, demo: true, whatsapp: { token: 'test-token', phoneNumberId: '123', testRecipient: '0790000000', fetch: fakeFetch } });
   await new Promise((r) => app.server.listen(0, '127.0.0.1', r));
   t.after(() => { app.close(); fs.rmSync(dataDir, { recursive: true, force: true }); });
   const base = `http://127.0.0.1:${app.server.address().port}/api/`;
@@ -52,6 +60,14 @@ test('patient to pharmacy to admin flow', async (t) => {
   const created = await call('POST', 'requests', patient, { facilityId: target.id, dispenseDate: date, documentIds: ids });
   assert.equal(created.status, 200, JSON.stringify(created.data));
   const id = created.data.id;
+  await app.flushWhatsApp();
+  assert.equal(outbox.length, 1, 'submission confirmation sent once');
+  assert.equal(outbox[0].url, 'https://graph.facebook.com/v27.0/123/messages');
+  assert.equal(outbox[0].auth, 'Bearer test-token');
+  assert.equal(outbox[0].body.to, '962790000000', 'sample patients only reach the test recipient');
+  assert.equal(outbox[0].body.template.name, 'wt_request_received');
+  assert.equal(outbox[0].body.template.language.code, 'ar');
+  assert.ok(outbox[0].body.template.components[0].parameters.some((p) => p.text === created.data.code));
 
   // Isolation between patients and between pharmacies.
   assert.equal((await call('GET', `documents/${ids[0]}/file`, other)).status, 404);
@@ -72,6 +88,25 @@ test('patient to pharmacy to admin flow', async (t) => {
   assert.equal((await call('POST', `requests/${id}/pay/simulate-confirm`, patient, {})).status, 200);
   assert.equal((await action({ action: 'collect' })).data.status, 'collected');
   assert.ok((await call('GET', 'notifications', patient)).data.some((n) => n.kind === 'collected'), 'thank-you message');
+  await app.flushWhatsApp();
+  assert.deepEqual(outbox.map((m) => m.body.template.name), ['wt_request_received', 'wt_medicines_ready', 'wt_medicines_received']);
+  assert.ok(!JSON.stringify(outbox[1].body).includes('"x"'), 'no medicine names in messages');
+  const messages = (await call('GET', `staff/requests/${id}`, sweileh)).data.messages;
+  assert.deepEqual(messages.map((m) => m.delivery), ['sent', 'sent', 'sent']);
+
+  // A gateway failure is recorded and does not block the request itself.
+  gatewayDown = true;
+  const second = await call('POST', 'requests', other, { facilityId: target.id, dispenseDate: date, documentIds: [] });
+  assert.equal(second.status, 400);
+  await call('POST', 'me/consent', other, {});
+  const otherIds = [];
+  for (const kind of ['prescription', 'insurance', 'white_card']) otherIds.push((await call('POST', 'documents', other, { kind, filename: kind + '.png', data: png })).data.id);
+  const third = await call('POST', 'requests', other, { facilityId: target.id, dispenseDate: date, documentIds: otherIds });
+  assert.equal(third.status, 200);
+  await app.flushWhatsApp();
+  assert.equal((await call('GET', `staff/requests/${third.data.id}`, sweileh)).data.messages[0].delivery, 'failed');
+  gatewayDown = false;
+  await call('POST', `requests/${third.data.id}/cancel`, other, {});
 
   // Refill reminder fires once, using the facility's own rule.
   app.q.run('UPDATE refills SET next_date=?', addDays(ammanDate(), 2));
@@ -92,5 +127,5 @@ test('patient to pharmacy to admin flow', async (t) => {
   const board = (await call('GET', 'admin/dashboard', admin)).data;
   assert.ok(board.totals.total > 100 && board.daily.length === 30);
   assert.equal((await call('POST', 'admin/clear-demo', admin, {})).status, 200);
-  assert.equal((await call('GET', 'admin/dashboard', admin)).data.totals.total, 1);
+  assert.equal((await call('GET', 'admin/dashboard', admin)).data.totals.total, 2);
 });
