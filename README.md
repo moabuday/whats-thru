@@ -7,6 +7,12 @@ Arabic, right-to-left web app that lets chronic-disease patients pre-order their
     npm start        # http://127.0.0.1:4600
     npm test         # end-to-end API test
 
+| View | Link |
+|---|---|
+| End user | http://127.0.0.1:4600/patient |
+| Doctor / pharmacy | http://127.0.0.1:4600/pharmacy |
+| Admin | http://127.0.0.1:4600/admin |
+
 Demo staff accounts are in `config/demo.json`. To start over with fresh demo data, stop the server and delete `data/whatsthru.db*`.
 
 ## What is covered

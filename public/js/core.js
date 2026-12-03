@@ -40,7 +40,10 @@ const table = (heads, rows, empty = 'لا توجد بيانات') => (rows.lengt
   ? el('div', { class: 'table' }, el('table', {}, el('thead', {}, el('tr', {}, heads.map((h) => el('th', {}, h)))), el('tbody', {}, rows.map((r) => el('tr', {}, r.map((c) => el('td', {}, c)))))))
   : el('p', { class: 'muted' }, empty));
 
-const state = { token: sessionStorage.getItem('wt-token'), me: null, config: null, tab: null };
+// /patient, /pharmacy and /admin each show one view and keep their own session. "/" offers all.
+const PORTAL = { '/patient': 'patient', '/pharmacy': 'pharmacist', '/admin': 'admin' }[location.pathname] || null;
+const TOKEN_KEY = PORTAL ? 'wt-token:' + PORTAL : 'wt-token';
+const state = { token: sessionStorage.getItem(TOKEN_KEY), me: null, config: null, tab: null };
 
 async function api(path, { method = 'GET', body, raw } = {}) {
   const res = await fetch('/api/' + path, {
@@ -105,14 +108,20 @@ const show = (...nodes) => document.getElementById('view').replaceChildren(...no
 
 async function signIn(token) {
   state.token = token;
-  sessionStorage.setItem('wt-token', token);
-  state.me = await api('me');
+  const me = await api('me');
+  if (PORTAL && me.role !== PORTAL) {
+    await api('auth/logout', { method: 'POST', body: {} }).catch(() => {});
+    state.token = null;
+    throw new Error('هذا الحساب لا يخص هذه الصفحة');
+  }
+  sessionStorage.setItem(TOKEN_KEY, token);
+  state.me = me;
   state.tab = null;
   render();
 }
 async function signOut(tellServer) {
   if (tellServer) await api('auth/logout', { method: 'POST', body: {} }).catch(() => {});
-  sessionStorage.removeItem('wt-token');
+  sessionStorage.removeItem(TOKEN_KEY);
   Object.assign(state, { token: null, me: null, tab: null });
   document.querySelectorAll('dialog').forEach((d) => d.remove());
   patientReset();
@@ -123,18 +132,19 @@ function loginScreen() {
   shell([], null, '');
   const username = el('input', { autocomplete: 'username', required: true, dir: 'ltr' });
   const password = el('input', { type: 'password', autocomplete: 'current-password', required: true, dir: 'ltr' });
+  const patientCard = el('div', { class: 'card' }, el('h2', {}, 'المراجعون'),
+    el('p', { class: 'muted' }, 'عند الربط مع تطبيق سند يتم الدخول تلقائياً بهويتك.'),
+    state.config.demo
+      ? state.config.demoPatients.map((p) => el('p', {}, el('button', { onclick: act(async () => signIn((await api('auth/demo', { method: 'POST', body: { nationalId: p.nationalId } })).token)) }, 'دخول تجريبي: ' + p.name)))
+      : el('p', { class: 'notice' }, 'يرجى فتح الخدمة من داخل تطبيق سند.'));
+  const staffTitle = { pharmacist: 'دخول الطبيب / الصيدلية', admin: 'دخول الإدارة' }[PORTAL] || 'الصيدلية والإدارة';
+  const staffCard = el('form', { class: 'card', onsubmit: act(async () => signIn((await api('auth/staff', { method: 'POST', body: { username: username.value, password: password.value } })).token)) },
+    el('h2', {}, staffTitle), field('اسم المستخدم', username), field('كلمة المرور', password), el('button', { type: 'submit' }, 'دخول'));
   show(
     el('div', { class: 'card' }, el('h1', {}, 'خدمة واتس ثرو'),
       el('p', {}, 'اطلب علاجك الشهري للأمراض المزمنة مسبقاً واستلمه من شباك الخدمة دون انتظار.'),
       el('div', { class: 'row' }, badge('خدمة مجانية', 'good'), badge('آمنة وسهلة', 'good'), badge('بدون انتظار', 'good'))),
-    el('div', { class: 'two' },
-      el('div', { class: 'card' }, el('h2', {}, 'المراجعون'),
-        el('p', { class: 'muted' }, 'عند الربط مع تطبيق سند يتم الدخول تلقائياً بهويتك.'),
-        state.config.demo
-          ? state.config.demoPatients.map((p) => el('p', {}, el('button', { onclick: act(async () => signIn((await api('auth/demo', { method: 'POST', body: { nationalId: p.nationalId } })).token)) }, 'دخول تجريبي: ' + p.name)))
-          : el('p', { class: 'notice' }, 'يرجى فتح الخدمة من داخل تطبيق سند.')),
-      el('form', { class: 'card', onsubmit: act(async () => signIn((await api('auth/staff', { method: 'POST', body: { username: username.value, password: password.value } })).token)) },
-        el('h2', {}, 'الصيدلية والإدارة'), field('اسم المستخدم', username), field('كلمة المرور', password), el('button', { type: 'submit' }, 'دخول'))),
+    PORTAL === 'patient' ? patientCard : PORTAL ? staffCard : el('div', { class: 'two' }, patientCard, staffCard),
   );
 }
 
@@ -154,6 +164,6 @@ async function boot() {
     history.replaceState(null, '', location.pathname);
     try { return await signIn((await api('auth/sanad', { method: 'POST', body: { assertion } })).token); } catch (e) { toast(e.message, true); }
   }
-  if (state.token) { try { state.me = await api('me'); } catch { state.token = null; sessionStorage.removeItem('wt-token'); } }
+  if (state.token) { try { state.me = await api('me'); } catch { state.token = null; sessionStorage.removeItem(TOKEN_KEY); } }
   render();
 }

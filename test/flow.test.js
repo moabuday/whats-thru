@@ -19,6 +19,11 @@ test('patient to pharmacy to admin flow', async (t) => {
     const type = res.headers.get('content-type');
     return { status: res.status, data: type.includes('json') ? await res.json() : Buffer.from(await res.arrayBuffer()) };
   };
+  for (const page of ['patient', 'pharmacy', 'admin']) {
+    const res = await fetch(base.replace('api/', page));
+    assert.equal(res.status, 200, page);
+    assert.ok((await res.text()).includes('js/core.js'), page);
+  }
   const staff = async (name) => { const u = config.users.find((x) => x.username === name); return (await call('POST', 'auth/staff', null, { username: name, password: u.password })).data.token; };
 
   const patient = (await call('POST', 'auth/demo', null, { nationalId: '0000000001' })).data.token;

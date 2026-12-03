@@ -563,7 +563,9 @@ function createApp({ dataDir = path.join(__dirname, '..', 'data'), demo = true }
         if (result.file) { res.writeHead(200, { 'Content-Type': result.mime, 'Cache-Control': 'no-store' }); return res.end(result.file); }
         return send(200, result);
       }
-      const file = path.join(PUBLIC, url.pathname === '/' ? 'index.html' : url.pathname);
+      // One page serves every view; the browser reads the path to pick the sign-in screen.
+      const isPortal = ['/', '/patient', '/pharmacy', '/admin'].includes(url.pathname);
+      const file = path.join(PUBLIC, isPortal ? 'index.html' : url.pathname);
       if (!file.startsWith(PUBLIC + path.sep) || !TYPES[path.extname(file)] || !fs.existsSync(file)) return send(404, { error: 'غير موجود' });
       res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)], 'Cache-Control': 'no-cache' });
       res.end(fs.readFileSync(file));
