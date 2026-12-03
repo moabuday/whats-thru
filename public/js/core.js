@@ -41,7 +41,8 @@ const table = (heads, rows, empty = 'لا توجد بيانات') => (rows.lengt
   : el('p', { class: 'muted' }, empty));
 
 // /patient, /pharmacy and /admin each show one view and keep their own session. "/" offers all.
-const PORTAL = { '/patient': 'patient', '/pharmacy': 'pharmacist', '/admin': 'admin' }[location.pathname] || null;
+// Matched on the last path segment so it also works when hosted in a subfolder.
+const PORTAL = { patient: 'patient', pharmacy: 'pharmacist', admin: 'admin' }[location.pathname.split('/').filter(Boolean).pop()] || null;
 const TOKEN_KEY = PORTAL ? 'wt-token:' + PORTAL : 'wt-token';
 const state = { token: sessionStorage.getItem(TOKEN_KEY), me: null, config: null, tab: null };
 
@@ -138,8 +139,12 @@ function loginScreen() {
       ? state.config.demoPatients.map((p) => el('p', {}, el('button', { onclick: act(async () => signIn((await api('auth/demo', { method: 'POST', body: { nationalId: p.nationalId } })).token)) }, 'دخول تجريبي: ' + p.name)))
       : el('p', { class: 'notice' }, 'يرجى فتح الخدمة من داخل تطبيق سند.'));
   const staffTitle = { pharmacist: 'دخول الطبيب / الصيدلية', admin: 'دخول الإدارة' }[PORTAL] || 'الصيدلية والإدارة';
-  const staffCard = el('form', { class: 'card', onsubmit: act(async () => signIn((await api('auth/staff', { method: 'POST', body: { username: username.value, password: password.value } })).token)) },
-    el('h2', {}, staffTitle), field('اسم المستخدم', username), field('كلمة المرور', password), el('button', { type: 'submit' }, 'دخول'));
+  // The static demo has no server to check passwords, so it offers one-click accounts.
+  const staffCard = state.config.staticDemo
+    ? el('div', { class: 'card' }, el('h2', {}, staffTitle), state.config.demoStaff.filter((u) => !PORTAL || u.role === PORTAL).map((u) => el('p', {},
+      el('button', { onclick: act(async () => signIn((await api('auth/staff', { method: 'POST', body: { username: u.username } })).token)) }, 'دخول تجريبي: ' + u.name))))
+    : el('form', { class: 'card', onsubmit: act(async () => signIn((await api('auth/staff', { method: 'POST', body: { username: username.value, password: password.value } })).token)) },
+      el('h2', {}, staffTitle), field('اسم المستخدم', username), field('كلمة المرور', password), el('button', { type: 'submit' }, 'دخول'));
   show(
     el('div', { class: 'card' }, el('h1', {}, 'خدمة واتس ثرو'),
       el('p', {}, 'اطلب علاجك الشهري للأمراض المزمنة مسبقاً واستلمه من شباك الخدمة دون انتظار.'),

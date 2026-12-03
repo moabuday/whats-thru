@@ -2,6 +2,18 @@
 
 Arabic, right-to-left web app that lets chronic-disease patients pre-order their monthly medicines. Prototype, intended to be embedded in Sanad later. No npm dependencies; needs Node 24 or newer.
 
+## Online demo
+
+An unofficial prototype. It runs entirely in your browser with made-up data: nothing is sent anywhere. Do not upload real documents.
+
+| View | Link |
+|---|---|
+| المراجع (end user) | https://moabuday.github.io/whats-thru/patient/ |
+| الطبيب / الصيدلية (pharmacy) | https://moabuday.github.io/whats-thru/pharmacy/ |
+| الإدارة (admin) | https://moabuday.github.io/whats-thru/admin/ |
+
+The demo is published by `.github/workflows/pages.yml` on every push to `main`. It replaces the server with `pages/demo-api.js`, a simplified imitation without any security.
+
 ## Run
 
     npm start        # http://127.0.0.1:4600

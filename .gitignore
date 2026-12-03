@@ -3,3 +3,4 @@ data/doc.key
 data/uploads/
 node_modules/
 .env
+dist/
